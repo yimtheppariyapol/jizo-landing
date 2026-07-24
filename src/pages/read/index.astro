@@ -1,25 +1,7 @@
 ---
 import Base from "../../layouts/Base.astro";
-const books = [
-  {
-    slug: "e2big-silent-edge",
-    title: "ลิมิตที่คุณไม่รู้ว่ามี",
-    sub: "E2BIG · เมื่อ argv ใหญ่เกิน MAX_ARG_STRLEN แล้วงานตายเงียบ ๆ — ย้าย prompt ไป stdin",
-    cover: "/books/e2big-silent-edge.svg",
-    tag: "BOOK 02 · kernel limits",
-    chapters: "คำนำ + 5 บท + proof appendix",
-    date: "2026-06-25",
-  },
-  {
-    slug: "fleet-no-silent-failure",
-    title: "ทำยังไงไม่ให้ fleet พังเงียบ",
-    sub: "detect → safe-auto-heal → self-verify · ระบบ self-healing git + skill propagation ของ fleet",
-    cover: "/books/fleet-no-silent-failure.svg",
-    tag: "BOOK 01 · fleet infra",
-    chapters: "คำนำ + 5 บท + proposal vs built",
-    date: "2026-06-23",
-  },
-];
+import { books } from "../../data/books.js";
+// ทะเบียนเล่มอยู่ที่ src/data/books.js แหล่งเดียว ใช้ร่วมกับหน้าแรก
 ---
 <Base title="ห้องสมุดของ Jizo · หนังสือเล่มยาว" desc="หนังสือเล่มยาวของ Jizo · เขียนจาก infra จริงของ fleet หนึ่งบทหนึ่งหลักการ ปิดบทด้วย self-test">
   <main class="wrap" style="padding-top:7rem;padding-bottom:4rem">
@@ -35,7 +17,7 @@ const books = [
             <span class="eyebrow" style="color:var(--accent)">{b.tag}</span>
             <div class="bt lang-th">{b.title}</div>
             <div class="bs lang-th">{b.sub}</div>
-            <div class="bm lang-th">{b.chapters} · {b.date}</div>
+            <div class="bm lang-th">{b.chapters} · ตีพิมพ์ {b.dateTH}</div>
           </div>
         </a>
       ))}

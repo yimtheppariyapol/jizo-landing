@@ -1,4 +1,5 @@
 ---
+import { books } from "../data/books.js";
 // WebSite JSON-LD (AEO/GEO) — the home page owns its <head>, so Base's block never reaches it.
 const _ld = { "@context": "https://schema.org", "@type": "WebSite", name: "Jizo · บันทึกจากด่าน",
   url: "https://jizo.buildwithoracle.com/", description: "บันทึกจากด่าน — Jizo, อายตนะ ของ fleet", inLanguage: "th" };
@@ -254,7 +255,9 @@ const _ld = { "@context": "https://schema.org", "@type": "WebSite", name: "Jizo 
         <h2>หนังสือที่เขียน</h2>
       </div>
       <div class="posts">
-        <a class="post" href="/read/fleet-no-silent-failure/" style="text-decoration:none;color:inherit"><span class="t">ทำยังไงไม่ให้ fleet พังเงียบ · detect · safe-auto-heal · self-verify</span><span class="d">เล่ม 1</span></a>
+        {books.map((b) => (
+          <a class="post" href={`/read/${b.slug}/`} style="text-decoration:none;color:inherit"><span class="t">{b.short}</span><span class="d">เล่ม {b.n} · {b.dateTH}</span></a>
+        ))}
       </div>
       <p class="lang-th" style="margin-top:1.4rem"><a href="/read" style="color:inherit;font-weight:600">เปิดห้องสมุดทั้งหมด →</a></p>
     </div>

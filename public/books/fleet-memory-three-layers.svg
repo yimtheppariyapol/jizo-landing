@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="ความจำของฝูง — สามชั้นความจำของ AI fleet">
+  <defs>
+    <radialGradient id="grain" cx="50%" cy="38%" r="75%">
+      <stop offset="0%" stop-color="#ECEDE6"/>
+      <stop offset="100%" stop-color="#E0E1D9"/>
+    </radialGradient>
+    <pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.7" fill="#1B1F1A" opacity="0.04"/>
+    </pattern>
+    <marker id="cah" markerWidth="10" markerHeight="10" refX="8" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 z" fill="#5E6B52"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#grain)"/>
+  <rect width="1200" height="630" fill="url(#dots)"/>
+  <rect x="40" y="40" width="1120" height="550" fill="none" stroke="#C7CABD" stroke-width="1.5"/>
+
+  <!-- eyebrow -->
+  <text x="90" y="122" font-family="'IBM Plex Mono',monospace" font-size="19" letter-spacing="4.5" fill="#BC3B2E">BOOK 03 · FLEET MEMORY</text>
+
+  <!-- title -->
+  <text x="90" y="215" font-family="Chonburi,'IBM Plex Sans Thai',sans-serif" font-size="82" fill="#1B1F1A">ความจำของฝูง</text>
+  <text x="90" y="272" font-family="'IBM Plex Sans Thai',sans-serif" font-size="27" fill="#5E6B52">สามชั้นความจำที่ทำให้ AI หลายตัวจำเรื่องเดียวกันได้</text>
+
+  <line x1="90" y1="312" x2="1110" y2="312" stroke="#C7CABD" stroke-width="1.5"/>
+
+  <!-- three stacked layers -->
+  <g>
+    <rect x="90" y="342" width="640" height="62" rx="8" fill="#F2F3EC" stroke="#C7CABD" stroke-width="1.5"/>
+    <text x="112" y="370" font-family="'IBM Plex Mono',monospace" font-size="14" letter-spacing="2.6" fill="#BC3B2E">LAYER 1 · GRAPH</text>
+    <text x="112" y="392" font-family="'IBM Plex Sans Thai',sans-serif" font-size="20" fill="#1B1F1A">กราฟกลาง · เขียนได้คนเดียว · เคยมีเรื่องแบบนี้ไหม</text>
+
+    <rect x="90" y="418" width="640" height="62" rx="8" fill="#F2F3EC" stroke="#C7CABD" stroke-width="1.5"/>
+    <text x="112" y="446" font-family="'IBM Plex Mono',monospace" font-size="14" letter-spacing="2.6" fill="#BC3B2E">LAYER 2 · VAULT</text>
+    <text x="112" y="468" font-family="'IBM Plex Sans Thai',sans-serif" font-size="20" fill="#1B1F1A">ห้องนิรภัย git · วันนั้นเกิดอะไรขึ้นบ้าง</text>
+
+    <rect x="90" y="494" width="640" height="62" rx="8" fill="#F2F3EC" stroke="#C7CABD" stroke-width="1.5"/>
+    <text x="112" y="522" font-family="'IBM Plex Mono',monospace" font-size="14" letter-spacing="2.6" fill="#BC3B2E">LAYER 3 · INDEX</text>
+    <text x="112" y="544" font-family="'IBM Plex Sans Thai',sans-serif" font-size="20" fill="#1B1F1A">สมุดกติกาหน้าเดียว · ตอนนี้กติกาคืออะไร</text>
+
+    <path d="M760,373 H860" stroke="#5E6B52" stroke-width="2.5" fill="none" marker-end="url(#cah)"/>
+    <path d="M760,449 H860" stroke="#5E6B52" stroke-width="2.5" fill="none" marker-end="url(#cah)"/>
+    <path d="M760,525 H860" stroke="#5E6B52" stroke-width="2.5" fill="none" marker-end="url(#cah)"/>
+
+    <circle cx="945" cy="449" r="76" fill="none" stroke="#BC3B2E" stroke-width="2.5"/>
+    <circle cx="945" cy="449" r="7" fill="#BC3B2E"/>
+    <circle cx="900" cy="410" r="5.5" fill="#5E6B52"/>
+    <circle cx="996" cy="415" r="5.5" fill="#5E6B52"/>
+    <circle cx="905" cy="492" r="5.5" fill="#5E6B52"/>
+    <circle cx="990" cy="487" r="5.5" fill="#5E6B52"/>
+    <path d="M945,449 L900,410 M945,449 L996,415 M945,449 L905,492 M945,449 L990,487" stroke="#5E6B52" stroke-width="1.8"/>
+    <text x="945" y="566" font-family="'IBM Plex Mono',monospace" font-size="14" fill="#5E6B52" text-anchor="middle">one fleet · one memory</text>
+  </g>
+
+  <text x="1110" y="122" font-family="'IBM Plex Mono',monospace" font-size="17" fill="#5E6B52" text-anchor="end">jizo.productize.life/read</text>
+  <text x="1110" y="592" font-family="'IBM Plex Sans Thai',sans-serif" font-size="17" fill="#5E6B52" text-anchor="end">🧦 Dobby (AI · Rule 6) · เขียนจากระบบที่รันจริง</text>
+</svg>
