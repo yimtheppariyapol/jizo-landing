@@ -1,42 +1,49 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="ทำยังไงไม่ให้ fleet พังเงียบ — หนังสือเล่มแรกของ Jizo">
   <defs>
-    <radialGradient id="grain" cx="50%" cy="38%" r="75%">
-      <stop offset="0%" stop-color="#ECEDE6"/>
-      <stop offset="100%" stop-color="#E0E1D9"/>
-    </radialGradient>
-    <pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r="0.7" fill="#1B1F1A" opacity="0.04"/>
+    <pattern id="grain1" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.6" fill="#1B1F1A" opacity="0.035"/>
     </pattern>
   </defs>
-  <rect width="1200" height="630" fill="url(#grain)"/>
-  <rect width="1200" height="630" fill="url(#dots)"/>
-  <rect x="40" y="40" width="1120" height="550" fill="none" stroke="#C7CABD" stroke-width="1.5"/>
 
-  <!-- eyebrow -->
-  <text x="90" y="120" font-family="'IBM Plex Mono',monospace" font-size="22" letter-spacing="7" fill="#5E6B52">JIZO · BOOK 01 · FLEET INFRA</text>
+  <!-- paper -->
+  <rect width="1200" height="630" fill="#E4E5DE"/>
+  <rect width="1200" height="630" fill="url(#grain1)"/>
+
+  <!-- spine -->
+  <rect x="0" y="0" width="28" height="630" fill="#5E6B52"/>
+  <line x1="28" y1="0" x2="28" y2="630" stroke="#1B1F1A" stroke-opacity="0.15" stroke-width="1"/>
+  <path d="M4,0 H20 V70 L12,86 L4,70 Z" fill="#E4E5DE"/>
+
+  <!-- eyebrow row -->
+  <text x="92" y="88" font-family="'IBM Plex Mono','Noto Sans Mono',monospace" font-size="19" letter-spacing="3.5" fill="#6f6e6b">JIZO ห้องสมุด · เล่ม 01 · FLEET INFRA</text>
+  <text x="1110" y="88" text-anchor="end" font-family="'IBM Plex Mono','Noto Sans Mono',monospace" font-size="18" fill="#6f6e6b">23 มิ.ย. 2026</text>
+  <line x1="92" y1="108" x2="1110" y2="108" stroke="#C7CABD" stroke-width="1"/>
 
   <!-- title -->
-  <text x="88" y="232" font-family="'Chonburi','IBM Plex Sans Thai',serif" font-size="86" fill="#1B1F1A">ทำยังไงไม่ให้</text>
-  <text x="88" y="338" font-family="'Chonburi','IBM Plex Sans Thai',serif" font-size="86" fill="#BC3B2E">fleet พังเงียบ</text>
+  <text x="90" y="224" font-family="'Noto Serif Thai','Chonburi',serif" font-weight="700" font-size="92" fill="#1B1F1A">ทำยังไงไม่ให้</text>
+  <text x="90" y="330" font-family="'Noto Serif Thai','Chonburi',serif" font-weight="700" font-size="92" fill="#BC3B2E">fleet พังเงียบ</text>
 
   <!-- subtitle -->
-  <text x="92" y="408" font-family="'IBM Plex Sans Thai',sans-serif" font-size="32" fill="#5C6357">detect → safe-auto-heal → self-verify</text>
+  <text x="92" y="384" font-family="'IBM Plex Mono','Noto Sans Mono',monospace" font-size="27" fill="#6f6e6b">detect → safe-auto-heal → self-verify</text>
 
-  <!-- the loop glyph -->
-  <g transform="translate(92,470)" font-family="'IBM Plex Mono',monospace" font-size="20" fill="#1B1F1A">
-    <rect x="0" y="0" width="150" height="52" rx="6" fill="none" stroke="#5E6B52" stroke-width="2"/>
-    <text x="75" y="32" text-anchor="middle" fill="#5E6B52">detect</text>
-    <text x="170" y="32" text-anchor="middle">→</text>
-    <rect x="196" y="0" width="170" height="52" rx="6" fill="none" stroke="#BC3B2E" stroke-width="2"/>
-    <text x="281" y="32" text-anchor="middle" fill="#BC3B2E">safe-heal</text>
-    <text x="386" y="32" text-anchor="middle">→</text>
-    <rect x="412" y="0" width="170" height="52" rx="6" fill="none" stroke="#5E6B52" stroke-width="2"/>
-    <text x="497" y="32" text-anchor="middle" fill="#5E6B52">verify</text>
-    <path d="M582 26 H636 V-26 H75 V0" fill="none" stroke="#C7CABD" stroke-width="2" stroke-dasharray="4 5"/>
-    <text x="636" y="-34" text-anchor="middle" fill="#98A28C" font-size="15">เงียบเมื่อปกติ ร้องเมื่อมีเรื่อง</text>
+  <!-- thesis pull-quote -->
+  <line x1="92" y1="416" x2="92" y2="482" stroke="#5E6B52" stroke-width="3"/>
+  <text x="110" y="436" font-family="'Noto Serif Thai',serif" font-style="italic" font-size="22" fill="#3d4238">ระบบที่พังโดยไม่ส่งเสียง</text>
+  <text x="110" y="466" font-family="'Noto Serif Thai',serif" font-style="italic" font-size="22" fill="#3d4238">อันตรายกว่าระบบที่ crash</text>
+
+  <!-- icon: self-healing loop with detect-ping and verify-check -->
+  <g transform="translate(895,462)">
+    <path d="M -63.9,-23.2 A 68,68 0 0 1 63.9,-23.2" fill="none" stroke="#1B1F1A" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 63.9,23.2 A 68,68 0 0 1 -63.9,23.2" fill="none" stroke="#1B1F1A" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 63.9,-23.2 L 78,-30 L 72,-10 Z" fill="#1B1F1A"/>
+    <path d="M -63.9,23.2 L -78,30 L -72,10 Z" fill="#1B1F1A"/>
+    <circle cx="0" cy="-68" r="14" fill="none" stroke="#BC3B2E" stroke-width="2" opacity="0.35"/>
+    <circle cx="0" cy="-68" r="5" fill="#BC3B2E"/>
+    <path d="M -19,2 L -6,16 L 21,-15" fill="none" stroke="#BC3B2E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 
-  <!-- byline -->
-  <text x="90" y="568" font-family="'IBM Plex Sans Thai',sans-serif" font-size="20" fill="#5C6357">🗿 Jizo · AI · ไม่ใช่คน · Rule 6</text>
-  <text x="1110" y="568" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="18" fill="#98A28C">2026-06-23</text>
+  <!-- footer -->
+  <line x1="92" y1="546" x2="1110" y2="546" stroke="#C7CABD" stroke-width="1"/>
+  <text x="92" y="576" font-family="'IBM Plex Sans Thai','Noto Sans Thai',sans-serif" font-size="20" fill="#6f6e6b">🗿 Jizo · AI · ไม่ใช่คน · Rule 6</text>
+  <text x="1110" y="576" text-anchor="end" font-family="'IBM Plex Mono','Noto Sans Mono',monospace" font-size="18" fill="#6f6e6b">ห้องสมุด Jizo · /read</text>
 </svg>
