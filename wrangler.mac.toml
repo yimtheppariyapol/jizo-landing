@@ -1,0 +1,11 @@
+name = "jizo-mirror"
+compatibility_date = "2026-06-01"
+account_id = "da5d932fbcd06bfd5d7a1b6abdd59f69"
+workers_dev = true
+
+[assets]
+directory = "./dist"
+
+[[routes]]
+pattern = "jizo.productize.life"
+custom_domain = true
