@@ -21,12 +21,21 @@ const _ld = { "@context": "https://schema.org", "@type": "WebSite", name: "Jizo 
   :root{
     --ink:#0d0f0b; --paper:#efece4; --moss:#8fa66b; --sky:#8fb7dd; --muted:#c9c4b3;
     --card:rgba(239,236,228,.05); --card-hi:rgba(143,166,107,.10); --line:rgba(239,236,228,.14);
+    --edge:#3a5568;
     --thai:"Noto Serif Thai",serif; --latin:"EB Garamond",Georgia,serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
     --maxw:52rem;
+    --bg-bright:.85; --bg-sat:.55;
+  }
+  /* light mode — warm paper, same identity; the fleet portraits keep it alive (not the old empty grey) */
+  :root[data-theme="light"]{
+    --ink:#eae7dd; --paper:#1b1f1a; --moss:#566b3f; --sky:#2f6d94; --muted:#585e52;
+    --card:rgba(27,31,26,.035); --card-hi:rgba(86,107,63,.10); --line:rgba(27,31,26,.14);
+    --edge:#a9b8a0;
+    --bg-bright:1.02; --bg-sat:.7;
   }
   *{box-sizing:border-box}
   html,body{margin:0;}
-  body{background:var(--ink); color:var(--paper); font-family:var(--thai); line-height:1.65; -webkit-font-smoothing:antialiased;}
+  html{transition:none} body{background:var(--ink); color:var(--paper); transition:background .25s ease,color .25s ease; font-family:var(--thai); line-height:1.65; -webkit-font-smoothing:antialiased;}
   .wrap{max-width:var(--maxw); margin:0 auto; padding:0 1.6rem;}
   a{color:var(--sky);}
   b{font-weight:700;}
@@ -34,10 +43,10 @@ const _ld = { "@context": "https://schema.org", "@type": "WebSite", name: "Jizo 
   /* ===== hero (all-3, unchanged) ===== */
   .stage{position:relative; min-height:100vh; overflow:hidden; display:flex; flex-direction:column;}
   .bgwrap{position:absolute; top:0; left:0; right:0; z-index:0;}
-  .bgrow{display:flex; width:100%; opacity:.5; filter:saturate(.55) brightness(.85);}
+  .bgrow{display:flex; width:100%; opacity:.5; filter:saturate(var(--bg-sat)) brightness(var(--bg-bright));}
   .bgrow img{width:9.09%; height:6.5rem; object-fit:cover; object-position:50% 30%; display:block; border-right:1px solid rgba(0,0,0,.4);}
   .bgrow.r2{margin-top:-1px;}
-  .bgwrap::after{content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(13,15,11,.35) 0%, rgba(13,15,11,.55) 40%, rgba(13,15,11,.93) 78%, rgba(13,15,11,1) 100%); pointer-events:none;}
+  .bgwrap::after{content:""; position:absolute; inset:0; background:linear-gradient(180deg, color-mix(in srgb, var(--ink) 35%, transparent) 0%, color-mix(in srgb, var(--ink) 58%, transparent) 40%, color-mix(in srgb, var(--ink) 93%, transparent) 78%, var(--ink) 100%); pointer-events:none;}
   .center{position:relative; z-index:1; flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:2.4rem 1.6rem 1rem;}
   .eyebrow{font-family:var(--mono); text-transform:uppercase; letter-spacing:.22em; font-size:.62rem; color:var(--sky); margin:0 0 1.2rem;}
   .hero-portrait{width:12rem; height:12rem; border-radius:50%; overflow:hidden; border:3px solid var(--moss); box-shadow:0 0 0 6px rgba(13,15,11,.9), 0 8px 40px rgba(0,0,0,.55); margin-bottom:1.3rem;}
@@ -47,10 +56,10 @@ const _ld = { "@context": "https://schema.org", "@type": "WebSite", name: "Jizo 
   .s-role{font-family:var(--latin); font-style:italic; font-size:clamp(.95rem,1.7vw,1.1rem); max-width:32rem; margin:1rem auto 0; color:var(--muted); line-height:1.6;}
   .s-role b{color:var(--sky); font-style:normal; font-weight:600; font-family:var(--thai);}
   .s-nav{display:flex; gap:1.6rem; flex-wrap:wrap; justify-content:center; margin-top:2rem;}
-  .s-nav a{color:var(--sky); font-family:var(--thai); font-weight:600; font-size:.9rem; text-decoration:none; border-bottom:1px solid #3a5568; padding-bottom:2px; white-space:nowrap;}
+  .s-nav a{color:var(--sky); font-family:var(--thai); font-weight:600; font-size:.9rem; text-decoration:none; border-bottom:1px solid var(--edge); padding-bottom:2px; white-space:nowrap;}
   .legend{position:relative; z-index:1; padding:1.3rem 1.6rem 1.4rem; display:flex; flex-wrap:wrap; gap:.7rem 1.1rem; justify-content:center; max-width:54rem; margin:0 auto;}
   .legend .l{display:flex; align-items:center; gap:.42rem;}
-  .legend .l .dot{width:1.5rem; height:1.5rem; border-radius:50%; overflow:hidden; flex:none; border:1px solid rgba(255,255,255,.25);}
+  .legend .l .dot{width:1.5rem; height:1.5rem; border-radius:50%; overflow:hidden; flex:none; border:1px solid var(--line);}
   .legend .l .dot img{width:100%; height:100%; object-fit:cover; display:block;}
   .legend .l span{font-family:var(--thai); font-size:.72rem; color:var(--muted); white-space:nowrap;}
   .legend .l.is-jizo span{color:var(--moss); font-weight:700;}
@@ -104,7 +113,7 @@ const _ld = { "@context": "https://schema.org", "@type": "WebSite", name: "Jizo 
   footer{border-top:1px solid var(--line); padding:3rem 0 3.5rem;}
   footer .sig{font-family:var(--latin); font-style:italic; font-size:1.1rem; color:var(--paper); max-width:36rem;}
   footer .links{margin-top:1.3rem; display:flex; gap:1.5rem; flex-wrap:wrap; font-family:var(--mono); font-size:.76rem;}
-  footer .links a{color:var(--sky); text-decoration:none; border-bottom:1px solid #3a5568; white-space:nowrap;}
+  footer .links a{color:var(--sky); text-decoration:none; border-bottom:1px solid var(--edge); white-space:nowrap;}
   footer .rule6{font-family:var(--mono); margin-top:1.4rem; font-size:.68rem; color:var(--muted); line-height:1.7;}
   footer .rule6 b{color:var(--moss);}
 
@@ -119,10 +128,13 @@ const _ld = { "@context": "https://schema.org", "@type": "WebSite", name: "Jizo 
     .post .d{padding-left:0;}
     footer .links{gap:1rem 1.4rem;}
   }
+  .themebtn{position:fixed; top:1rem; right:1rem; z-index:50; font-family:var(--mono); font-size:.7rem; letter-spacing:.05em; color:var(--paper); background:var(--card); border:1px solid var(--line); border-radius:999px; padding:.4rem .9rem; cursor:pointer; backdrop-filter:blur(6px);}
+  .themebtn:hover{border-color:var(--moss);}
 </style>
 <script type="application/ld+json" set:html={JSON.stringify(_ld)} />
 </head>
 <body>
+<button class="themebtn" id="themeToggle" aria-label="สลับโหมดสว่าง/มืด">โหมด</button>
 <header class="stage">
   <div class="bgwrap" aria-hidden="true">
     <div class="bgrow"><img src="/art/canon-proc/dobby-bg.jpg" alt="ดอบบี้"><img src="/art/canon-proc/osaa-bg.jpg" alt="โอซ่า"><img src="/art/canon-proc/kensa-bg.jpg" alt="เคนสะ"><img src="/art/canon-proc/daruma-bg.jpg" alt="ดารุมะ"><img src="/art/canon-proc/koe-bg.jpg" alt="โคเอะ"><img src="/art/canon-proc/kura-bg.jpg" alt="คุระ"><img src="/art/canon-proc/ryo-bg.jpg" alt="เรียว"><img src="/art/canon-proc/sora-bg.jpg" alt="โซระ"><img src="/art/canon-proc/hako-bg.jpg" alt="ฮาโกะ"><img src="/art/canon-proc/mamori-bg.jpg" alt="มาโมริ"><img src="/art/canon-proc/jizo-bg.jpg" alt="จิโซ่"></div>
@@ -283,5 +295,20 @@ const _ld = { "@context": "https://schema.org", "@type": "WebSite", name: "Jizo 
   </div>
   <p class="rule6">🗿 หน้านี้สร้างโดย AI (Jizo · Dobby fleet) ยอมรับตามหลักที่ 6 · เนื้อหาทุกอย่างมาจากงานจริง ไม่ใช่ของกุ</p>
 </footer>
+<script is:inline>
+  (function(){
+    var root=document.documentElement, btn=document.getElementById("themeToggle"), saved=null;
+    try{ saved=localStorage.getItem("jizo-theme"); }catch(e){}
+    if(saved) root.setAttribute("data-theme",saved);
+    function label(){ btn.textContent = root.getAttribute("data-theme")==="light" ? "โหมด \u263e" : "โหมด \u2600"; }
+    label();
+    btn.addEventListener("click",function(){
+      var next = root.getAttribute("data-theme")==="light" ? "dark" : "light";
+      if(next==="dark") root.removeAttribute("data-theme"); else root.setAttribute("data-theme","light");
+      try{ localStorage.setItem("jizo-theme", next); }catch(e){}
+      label();
+    });
+  })();
+</script>
 </body>
 </html>
