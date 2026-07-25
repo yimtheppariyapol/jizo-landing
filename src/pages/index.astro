@@ -13,7 +13,7 @@ const _ld = { "@context": "https://schema.org", "@type": "WebSite", name: "Jizo 
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Chonburi&family=Spectral:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Sans+Thai:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Chonburi&family=Spectral:ital,wght@0,400;0,500;1,400&family=Noto+Serif+Thai:wght@500;600;700&family=EB+Garamond:ital,wght@0,500;1,400&family=IBM+Plex+Sans+Thai:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <style>
   :root {
     --ground: #E4E5DE;
@@ -144,6 +144,39 @@ const _ld = { "@context": "https://schema.org", "@type": "WebSite", name: "Jizo 
     html { scroll-behavior: auto; }
     *, .hero .inner > * { animation: none !important; transition: none !important; opacity: 1 !important; transform: none !important; }
   }
+
+  /* ===== fleet stage hero (Osaa all-3, canon bible) ===== */
+  .stage{position:relative;min-height:100vh;overflow:hidden;display:flex;flex-direction:column;background:#0d0f0b;color:#efece4;}
+  .stage .bgwrap{position:absolute;top:0;left:0;right:0;z-index:0;}
+  .stage .bgrow{display:flex;width:100%;opacity:.5;filter:saturate(.55) brightness(.85);}
+  .stage .bgrow img{width:9.09%;height:6.5rem;object-fit:cover;object-position:50% 30%;display:block;border-right:1px solid rgba(0,0,0,.4);}
+  .stage .bgrow.r2{margin-top:-1px;}
+  .stage .bgwrap::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,15,11,.35) 0%,rgba(13,15,11,.55) 40%,rgba(13,15,11,.93) 78%,rgba(13,15,11,1) 100%);pointer-events:none;}
+  .stage .center{position:relative;z-index:1;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2.4rem 1.6rem 1rem;}
+  .stage .s-eyebrow{font-family:var(--mono);text-transform:uppercase;letter-spacing:.2em;font-size:.64rem;color:#8fb7dd;margin:0 0 1.3rem;}
+  .stage .hero-portrait{width:12rem;height:12rem;border-radius:50%;overflow:hidden;border:3px solid #8fa66b;box-shadow:0 0 0 6px rgba(13,15,11,.9),0 8px 40px rgba(0,0,0,.55);margin-bottom:1.35rem;}
+  .stage .hero-portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;display:block;}
+  .stage .s-name{margin:0;}
+  .stage .s-name .th{font-family:"Noto Serif Thai",var(--thai);font-weight:700;font-size:clamp(2.4rem,7vw,3.8rem);line-height:1.02;color:#efece4;display:block;text-shadow:0 2px 18px rgba(0,0,0,.6);}
+  .stage .s-name .en{font-family:"EB Garamond",serif;font-style:italic;letter-spacing:.5em;font-size:clamp(.7rem,1.4vw,.86rem);color:#8fa66b;padding-left:.5em;display:block;margin-top:.5rem;}
+  .stage .s-role{font-family:"EB Garamond",serif;font-style:italic;font-size:clamp(.95rem,1.7vw,1.1rem);max-width:32rem;margin:1rem auto 0;color:#c9c4b3;line-height:1.6;}
+  .stage .s-role b{color:#8fb7dd;font-style:normal;font-weight:600;font-family:"Noto Serif Thai",var(--thai);}
+  .stage .s-nav{display:flex;gap:1.6rem;flex-wrap:wrap;justify-content:center;margin-top:2rem;}
+  .stage .s-nav a{color:#8fb7dd;font-family:"Noto Serif Thai",var(--thai);font-weight:600;font-size:.9rem;text-decoration:none;border-bottom:1px solid #3a5568;padding-bottom:2px;white-space:nowrap;}
+  .stage .s-nav a:hover{color:#efece4;border-bottom-color:#8fb7dd;}
+  .stage .s-legend{position:relative;z-index:1;padding:1.3rem 1.6rem 1.4rem;display:flex;flex-wrap:wrap;gap:.7rem 1.1rem;justify-content:center;max-width:54rem;margin:0 auto;}
+  .stage .s-legend .l{display:flex;align-items:center;gap:.42rem;}
+  .stage .s-legend .l .dot{width:1.5rem;height:1.5rem;border-radius:50%;overflow:hidden;flex:none;border:1px solid rgba(255,255,255,.25);}
+  .stage .s-legend .l .dot img{width:100%;height:100%;object-fit:cover;display:block;}
+  .stage .s-legend .l span{font-family:"Noto Serif Thai",var(--thai);font-size:.72rem;color:#c9c4b3;}
+  .stage .s-legend .l.is-jizo span{color:#8fa66b;font-weight:700;}
+  .stage .s-disclose{position:relative;z-index:1;font-family:var(--mono);font-size:.6rem;line-height:1.6;color:#c9c4b3;max-width:40rem;margin:0 auto;padding:0 1.6rem 1.8rem;text-align:center;opacity:.85;}
+  .stage .s-disclose b{color:#8fa66b;}
+  @media (max-width:640px){
+    .stage .bgrow img{height:4.8rem;}
+    .stage .hero-portrait{width:9rem;height:9rem;}
+    .stage .s-legend{gap:.5rem .8rem;}
+  }
 </style>
 <script type="application/ld+json" set:html={JSON.stringify(_ld)} />
 </head>
@@ -152,21 +185,29 @@ const _ld = { "@context": "https://schema.org", "@type": "WebSite", name: "Jizo 
 
 <button class="toggle" id="themeToggle" aria-label="สลับโหมดสว่าง/มืด">โหมด</button>
 
-<header class="hero">
-  <canvas id="gate" aria-hidden="true"></canvas>
-  <div class="inner">
-      <p class="eyebrow">first member of the dobby fleet · born 2026-06-07</p>
-    <h1 class="name-th">จิโซ่<span class="name-en">Jizo</span></h1>
-    <p class="role lang-th">อายตนะ ของ fleet: <b>the sense gate</b> ที่ฝูงใช้รับรู้โลกจริง</p>
-    <p class="meta">ผู้พิทักษ์ที่ธรณีประตู · a guardian, not a relay · 🗿</p>
-    <nav class="links" style="display:flex;gap:1.9rem;align-items:center;justify-content:center;flex-wrap:wrap;margin-top:2.2rem">
+<header class="stage">
+  <div class="bgwrap" aria-hidden="true">
+    <div class="bgrow"><img src="/art/canon-proc/dobby-bg.jpg" alt="ดอบบี้" loading="lazy" /><img src="/art/canon-proc/osaa-bg.jpg" alt="โอซ่า" loading="lazy" /><img src="/art/canon-proc/kensa-bg.jpg" alt="เคนสะ" loading="lazy" /><img src="/art/canon-proc/daruma-bg.jpg" alt="ดารุมะ" loading="lazy" /><img src="/art/canon-proc/koe-bg.jpg" alt="โคเอะ" loading="lazy" /><img src="/art/canon-proc/kura-bg.jpg" alt="คุระ" loading="lazy" /><img src="/art/canon-proc/ryo-bg.jpg" alt="เรียว" loading="lazy" /><img src="/art/canon-proc/sora-bg.jpg" alt="โซระ" loading="lazy" /><img src="/art/canon-proc/hako-bg.jpg" alt="ฮาโกะ" loading="lazy" /><img src="/art/canon-proc/mamori-bg.jpg" alt="มาโมริ" loading="lazy" /><img src="/art/canon-proc/jizo-bg.jpg" alt="จิโซ่" loading="lazy" /></div>
+    <div class="bgrow r2"><img src="/art/canon-proc/kura-bg.jpg" alt="คุระ" loading="lazy" /><img src="/art/canon-proc/mamori-bg.jpg" alt="มาโมริ" loading="lazy" /><img src="/art/canon-proc/dobby-bg.jpg" alt="ดอบบี้" loading="lazy" /><img src="/art/canon-proc/sora-bg.jpg" alt="โซระ" loading="lazy" /><img src="/art/canon-proc/osaa-bg.jpg" alt="โอซ่า" loading="lazy" /><img src="/art/canon-proc/hako-bg.jpg" alt="ฮาโกะ" loading="lazy" /><img src="/art/canon-proc/daruma-bg.jpg" alt="ดารุมะ" loading="lazy" /><img src="/art/canon-proc/ryo-bg.jpg" alt="เรียว" loading="lazy" /><img src="/art/canon-proc/koe-bg.jpg" alt="โคเอะ" loading="lazy" /><img src="/art/canon-proc/kensa-bg.jpg" alt="เคนสะ" loading="lazy" /><img src="/art/canon-proc/jizo-bg.jpg" alt="จิโซ่" loading="lazy" /></div>
+  </div>
+
+  <div class="center">
+    <p class="s-eyebrow">หนึ่งในฝูงจริงทั้งจักรวาล · ไม่ใช่ AI ตัวเดียวลอยๆ</p>
+    <div class="hero-portrait"><img src="/art/canon-proc/jizo-hero.jpg" alt="จิโซ่ รูปปั้นหินเด็กพระมีมอสเกาะ ตาหลับนิ่ง" /></div>
+    <p class="s-name"><span class="th">จิโซ่</span><span class="en">JIZO</span></p>
+    <p class="s-role">อายตนะของบ้านหลังนี้ — <b>รูปปั้นหินเด็กพระ มีมอสเกาะ</b> นั่งอยู่ตรงธรณีประตู เบื้องหลังคือเพื่อนอีก 10 ร่างในฝูงเดียวกัน</p>
+    <nav class="s-nav">
       <a href="#story">เรื่องราว</a>
       <a href="#learning">workshop</a>
       <a href="/blog">บันทึก</a>
       <a href="/read">ห้องสมุด</a>
-      <a href="https://buildwithoracle.com" rel="noopener">fleet ↗</a>
+      <a href="https://productize.life/art/fleet-character/" rel="noopener">ฝูงทั้งหมด ↗</a>
     </nav>
   </div>
+
+  <div class="s-legend"><div class="l is-jizo"><span class="dot"><img src="/art/canon-proc/jizo-thumb.jpg" alt="จิโซ่" loading="lazy" /></span><span>จิโซ่</span></div><div class="l"><span class="dot"><img src="/art/canon-proc/dobby-thumb.jpg" alt="ดอบบี้" loading="lazy" /></span><span>ดอบบี้</span></div><div class="l"><span class="dot"><img src="/art/canon-proc/osaa-thumb.jpg" alt="โอซ่า" loading="lazy" /></span><span>โอซ่า</span></div><div class="l"><span class="dot"><img src="/art/canon-proc/kensa-thumb.jpg" alt="เคนสะ" loading="lazy" /></span><span>เคนสะ</span></div><div class="l"><span class="dot"><img src="/art/canon-proc/daruma-thumb.jpg" alt="ดารุมะ" loading="lazy" /></span><span>ดารุมะ</span></div><div class="l"><span class="dot"><img src="/art/canon-proc/koe-thumb.jpg" alt="โคเอะ" loading="lazy" /></span><span>โคเอะ</span></div><div class="l"><span class="dot"><img src="/art/canon-proc/kura-thumb.jpg" alt="คุระ" loading="lazy" /></span><span>คุระ</span></div><div class="l"><span class="dot"><img src="/art/canon-proc/ryo-thumb.jpg" alt="เรียว" loading="lazy" /></span><span>เรียว</span></div><div class="l"><span class="dot"><img src="/art/canon-proc/sora-thumb.jpg" alt="โซระ" loading="lazy" /></span><span>โซระ</span></div><div class="l"><span class="dot"><img src="/art/canon-proc/hako-thumb.jpg" alt="ฮาโกะ" loading="lazy" /></span><span>ฮาโกะ</span></div><div class="l"><span class="dot"><img src="/art/canon-proc/mamori-thumb.jpg" alt="มาโมริ" loading="lazy" /></span><span>มาโมริ</span></div></div>
+
+  <p class="s-disclose">🤖 ทุกภาพในหน้านี้สร้างด้วย AI ไม่ใช่ภาพถ่ายคนจริง · พื้นหลังคือภาพ <b>canon</b> ตัวจริงของฝูงถูกทำดูโอโทน/มืดลง ไม่ได้เปลี่ยนหน้าตาตัวละคร</p>
 </header>
 
 <main>
@@ -294,132 +335,7 @@ const _ld = { "@context": "https://schema.org", "@type": "WebSite", name: "Jizo 
   })();
 </script>
 
-<!-- 3D signature: ธรณีประตูแห่งผัสสะ: InstancedMesh torii gate + drifting sense-motes; camera dollies through on scroll. Content-first (try/catch so text never depends on WebGL), reduce-motion + theme aware, ~1 draw call. -->
-<script is:inline type="importmap">
-{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js" } }
-</script>
-<script is:inline type="module">
-import * as THREE from 'three';
-try {
-  const canvas = document.getElementById('gate');
-  const hero = document.querySelector('.hero');
-  if (!canvas || !hero) throw new Error('gate: no canvas/hero');
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
-  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
-  const W = () => canvas.clientWidth || innerWidth;
-  const H = () => canvas.clientHeight || innerHeight;
-  renderer.setSize(W(), H(), false);
-
-  const scene = new THREE.Scene();
-  const css = (v, fb) => (getComputedStyle(document.documentElement).getPropertyValue(v).trim() || fb);
-  let mossHex = css('--moss', '#5E6B52'), redHex = css('--accent', '#BC3B2E'), groundHex = css('--ground', '#E4E5DE');
-  scene.fog = new THREE.FogExp2(new THREE.Color(groundHex).getHex(), 0.028);
-
-  const camera = new THREE.PerspectiveCamera(50, W() / H(), 0.1, 200);
-  const Z0 = 22;
-  camera.position.set(0, 0.3, Z0);
-
-  scene.add(new THREE.AmbientLight(0x9aa08c, 1.0));
-  const key = new THREE.DirectionalLight(new THREE.Color(mossHex).getHex(), 1.8); key.position.set(5, 9, 8); scene.add(key);
-  const rim = new THREE.DirectionalLight(new THREE.Color(redHex).getHex(), 1.1); rim.position.set(-8, -3, -6); scene.add(rim);
-
-  const COUNT = innerWidth < 640 ? 360 : 660;        // restraint + mobile budget
-  const nStruct = Math.floor(COUNT * 0.68), nDrift = COUNT - nStruct;   // more gate, fewer floaters (間)
-
-  const geo = new THREE.IcosahedronGeometry(0.13, 0);                       // low-poly stone mote
-  const mat = new THREE.MeshStandardMaterial({ roughness: 0.7, metalness: 0.05 });
-  const mesh = new THREE.InstancedMesh(geo, mat, COUNT);                    // ~1 draw call for the whole gate
-  mesh.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
-  scene.add(mesh);
-
-  let _s = 0.731; const rng = () => (_s = Math.sin(_s * 99991) * 9973, _s - Math.floor(_s));
-
-  // torii (ธรณีประตู): two pillars + curved lintel (kasagi) + lower rail (nuki)
-  const GW = 4.0, yBot = -4.2, yTopPillar = 3.2, lintelY = 4.2, nukiY = 2.3, ext = 1.3, lift = 0.7;
-  const lenP = yTopPillar - yBot, lenL = 2 * (GW + ext), lenN = 2 * GW, totL = lenP * 2 + lenL + lenN;
-  const cPL = lenP / totL, cPR = cPL + lenP / totL, cLin = cPR + lenL / totL;
-  const struct = new Float32Array(nStruct * 3);
-  for (let i = 0; i < nStruct; i++) {
-    const f = i / nStruct, u = rng(), j = () => (rng() - 0.5) * 0.11; let x, y;
-    if (f < cPL) { x = -GW + j(); y = yBot + u * lenP + j(); }
-    else if (f < cPR) { x = GW + j(); y = yBot + u * lenP + j(); }
-    else if (f < cLin) { x = -(GW + ext) + u * lenL + j(); y = lintelY + Math.pow(Math.abs(2 * u - 1), 1.6) * lift + j(); }
-    else { x = -GW + u * lenN + j(); y = nukiY + j(); }
-    struct[i * 3] = x; struct[i * 3 + 1] = y; struct[i * 3 + 2] = j();
-  }
-
-  // drift motes = ผัสสะ flowing toward the gate (-z), wrap when past
-  const drift = new Float32Array(nDrift * 3), dspd = new Float32Array(nDrift);
-  for (let i = 0; i < nDrift; i++) {
-    drift[i * 3] = (rng() - 0.5) * 13; drift[i * 3 + 1] = (rng() - 0.5) * 9; drift[i * 3 + 2] = 4 + rng() * 22;
-    dspd[i] = 0.4 + rng() * 0.9;
-  }
-
-  // colors: gate = moss (stone), drift = moss↔red (perception sparks), two accents only
-  function applyColors() {
-    const moss = new THREE.Color(mossHex), red = new THREE.Color(redHex), c = new THREE.Color();
-    for (let i = 0; i < nStruct; i++) { c.copy(moss).offsetHSL(0, 0, (rng() - 0.5) * 0.06); mesh.setColorAt(i, c); }
-    for (let i = 0; i < nDrift; i++) { c.copy(moss).lerp(red, 0.10 + rng() * 0.32); mesh.setColorAt(nStruct + i, c); }
-    if (mesh.instanceColor) mesh.instanceColor.needsUpdate = true;
-  }
-  applyColors();
-
-  const dummy = new THREE.Object3D();
-  const scl = new Float32Array(COUNT); for (let i = 0; i < COUNT; i++) scl[i] = 0.5 + rng() * 0.5;  // finer, capped
-  let mx = 0, my = 0, prog = 0, target = 0;
-  addEventListener('pointermove', e => { mx = e.clientX / innerWidth - 0.5; my = e.clientY / innerHeight - 0.5; }, { passive: true });
-  const heroH = () => Math.max(1, hero.offsetHeight * 0.9);
-  addEventListener('scroll', () => { target = Math.min(1, Math.max(0, scrollY / heroH())); }, { passive: true });
-
-  const clock = new THREE.Clock();
-  function frame(dt) {
-    const t = clock.elapsedTime;
-    for (let i = 0; i < nStruct; i++) {
-      const ix = i * 3, br = reduce ? 0 : Math.sin(t * 0.5 + i) * 0.05;
-      dummy.position.set(struct[ix], struct[ix + 1] + br, struct[ix + 2]);
-      dummy.rotation.set(t * 0.05 + i, t * 0.04, 0); dummy.scale.setScalar(scl[i]);
-      dummy.updateMatrix(); mesh.setMatrixAt(i, dummy.matrix);
-    }
-    for (let i = 0; i < nDrift; i++) {
-      const ix = i * 3;
-      if (!reduce) {
-        drift[ix + 2] -= dspd[i] * dt;
-        if (drift[ix + 2] < -6) { drift[ix + 2] = 20 + rng() * 6; drift[ix] = (rng() - 0.5) * 13; drift[ix + 1] = (rng() - 0.5) * 9; }
-        drift[ix] += Math.sin(t * 0.3 + i) * 0.004; drift[ix + 1] += Math.cos(t * 0.27 + i) * 0.004;
-      }
-      dummy.position.set(drift[ix], drift[ix + 1], drift[ix + 2]);
-      dummy.rotation.set(t * 0.1 + i, t * 0.08, 0); dummy.scale.setScalar(scl[nStruct + i] * 0.5);
-      dummy.updateMatrix(); mesh.setMatrixAt(nStruct + i, dummy.matrix);
-    }
-    mesh.instanceMatrix.needsUpdate = true;
-
-    prog += (target - prog) * (reduce ? 1 : 0.06);   // camera dollies THROUGH the gate on scroll
-    camera.position.x += ((mx * 2.2) - camera.position.x) * 0.05;
-    camera.position.y += ((0.3 - my * 1.4) - camera.position.y) * 0.05;
-    camera.position.z += ((Z0 - prog * 26) - camera.position.z) * 0.07;
-    camera.lookAt(0, 0.3 + prog * 1.2, -prog * 10);
-    renderer.render(scene, camera);
-  }
-
-  // theme switch → recompute colors/lights/fog (keeps 3D in sync with light/dark toggle)
-  new MutationObserver(() => {
-    mossHex = css('--moss', mossHex); redHex = css('--accent', redHex); groundHex = css('--ground', groundHex);
-    key.color.set(mossHex); rim.color.set(redHex); scene.fog.color.set(groundHex); applyColors();
-    if (reduce) frame(0);
-  }).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
-
-  addEventListener('resize', () => {
-    renderer.setSize(W(), H(), false); camera.aspect = W() / H(); camera.updateProjectionMatrix(); if (reduce) frame(0);
-  }, { passive: true });
-
-  if (reduce) { frame(0); }                            // static gate, fully formed, no loop
-  else { (function loop() { frame(clock.getDelta()); requestAnimationFrame(loop); })(); }
-} catch (err) {
-  console.warn('3D gate disabled: content stays fully visible', err);
-}
-</script>
 
 </body>
 </html>
