@@ -1,49 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="ความจำของฝูง — หนังสือเล่มที่ 3 ของห้องสมุด Jizo">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200" role="img" aria-label="ความจำของฝูง — หนังสือเล่มที่ 3 ของห้องสมุด Jizo">
   <defs>
-    <pattern id="grain3d" width="7" height="7" patternUnits="userSpaceOnUse">
+    <pattern id="grain3p" width="7" height="7" patternUnits="userSpaceOnUse">
       <circle cx="1" cy="1" r="0.6" fill="#efece4" opacity="0.035"/>
     </pattern>
   </defs>
 
-  <rect width="1200" height="630" fill="#0d0f0b"/>
-  <rect width="1200" height="630" fill="url(#grain3d)"/>
+  <rect width="900" height="1200" fill="#0d0f0b"/>
+  <rect width="900" height="1200" fill="url(#grain3p)"/>
 
-  <!-- spine: blue (third book, third accent — distinct from moss/rust used by vol 01/02) -->
-  <rect x="0" y="0" width="28" height="630" fill="#8fb7dd"/>
-  <line x1="28" y1="0" x2="28" y2="630" stroke="#000000" stroke-opacity="0.25" stroke-width="1"/>
-  <path d="M4,0 H20 V70 L12,86 L4,70 Z" fill="#0d0f0b"/>
+  <!-- spine: blue (third book, third accent) -->
+  <rect x="0" y="0" width="40" height="1200" fill="#8fb7dd"/>
+  <line x1="40" y1="0" x2="40" y2="1200" stroke="#000000" stroke-opacity="0.25" stroke-width="1"/>
+  <path d="M8,0 H32 V96 L20,116 L8,96 Z" fill="#0d0f0b"/>
 
   <!-- eyebrow row -->
-  <text x="92" y="88" font-family="'IBM Plex Mono','Noto Sans Mono',monospace" font-size="19" letter-spacing="3.5" fill="#8a8d80">JIZO ห้องสมุด · เล่ม 03 · FLEET MEMORY</text>
-  <text x="1110" y="88" text-anchor="end" font-family="'IBM Plex Mono','Noto Sans Mono',monospace" font-size="18" fill="#8a8d80">24 ก.ค. 2026</text>
-  <line x1="92" y1="108" x2="1110" y2="108" stroke="#efece4" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="88" y="80" font-family="'IBM Plex Mono','Noto Sans Mono',monospace" font-size="18" letter-spacing="2.5" fill="#8a8d80">JIZO ห้องสมุด · เล่ม 03</text>
+  <text x="812" y="80" text-anchor="end" font-family="'IBM Plex Mono','Noto Sans Mono',monospace" font-size="16" fill="#8a8d80">24 ก.ค. 2026</text>
+  <text x="88" y="106" font-family="'IBM Plex Mono','Noto Sans Mono',monospace" font-size="16" letter-spacing="2" fill="#6f7264">FLEET MEMORY</text>
+  <line x1="88" y1="126" x2="812" y2="126" stroke="#efece4" stroke-opacity="0.14" stroke-width="1"/>
 
-  <!-- title, single line -->
-  <text x="90" y="270" font-family="'Noto Serif Thai','Chonburi',serif" font-weight="700" font-size="92"><tspan fill="#efece4">ความจำ</tspan><tspan fill="#BC3B2E">ของฝูง</tspan></text>
+  <!-- title -->
+  <text x="88" y="272" font-family="'Noto Serif Thai','Chonburi',serif" font-weight="700" font-size="80" fill="#efece4">ความจำ</text>
+  <text x="88" y="378" font-family="'Noto Serif Thai','Chonburi',serif" font-weight="700" font-size="80" fill="#BC3B2E">ของฝูง</text>
 
-  <!-- subtitle, 2 lines -->
-  <text x="92" y="392" font-family="'IBM Plex Sans Thai','Noto Sans Thai',sans-serif" font-size="25" fill="#8a8d80">สามชั้นความจำที่ทำให้ AI</text>
-  <text x="92" y="420" font-family="'IBM Plex Sans Thai','Noto Sans Thai',sans-serif" font-size="25" fill="#8a8d80">หลายตัวจำเรื่องเดียวกันได้</text>
+  <!-- subtitle -->
+  <text x="88" y="426" font-family="'IBM Plex Sans Thai','Noto Sans Thai',sans-serif" font-size="23" fill="#8a8d80">สามชั้นความจำที่ทำให้ AI</text>
+  <text x="88" y="454" font-family="'IBM Plex Sans Thai','Noto Sans Thai',sans-serif" font-size="23" fill="#8a8d80">หลายตัวจำเรื่องเดียวกันได้</text>
 
-  <!-- thesis pull-quote, 3 short lines = the 3 layers named -->
-  <line x1="92" y1="444" x2="92" y2="528" stroke="#8fb7dd" stroke-width="3"/>
-  <text x="110" y="460" font-family="'Noto Serif Thai',serif" font-style="italic" font-size="20" fill="#b8bcae">กราฟกลางเขียนได้คนเดียว</text>
-  <text x="110" y="486" font-family="'Noto Serif Thai',serif" font-style="italic" font-size="20" fill="#b8bcae">ห้องนิรภัย git</text>
-  <text x="110" y="512" font-family="'Noto Serif Thai',serif" font-style="italic" font-size="20" fill="#b8bcae">สมุดกติกาหน้าเดียว</text>
+  <!-- thesis pull-quote: 3 short lines naming the 3 layers -->
+  <line x1="92" y1="482" x2="92" y2="576" stroke="#8fb7dd" stroke-width="3"/>
+  <text x="110" y="502" font-family="'Noto Serif Thai',serif" font-style="italic" font-size="19" fill="#b8bcae">กราฟกลางเขียนได้คนเดียว</text>
+  <text x="110" y="530" font-family="'Noto Serif Thai',serif" font-style="italic" font-size="19" fill="#b8bcae">ห้องนิรภัย git</text>
+  <text x="110" y="558" font-family="'Noto Serif Thai',serif" font-style="italic" font-size="19" fill="#b8bcae">สมุดกติกาหน้าเดียว</text>
 
-  <!-- icon: three stacked plates = three memory layers -->
-  <g transform="translate(895,470)">
-    <line x1="-90" y1="-40" x2="-90" y2="40" stroke="#efece4" stroke-opacity="0.25" stroke-width="1.5" stroke-dasharray="3 4"/>
-    <line x1="90" y1="-40" x2="90" y2="40" stroke="#efece4" stroke-opacity="0.25" stroke-width="1.5" stroke-dasharray="3 4"/>
-    <ellipse cx="0" cy="40" rx="90" ry="26" fill="#171a14" stroke="#8a8d80" stroke-width="2.5"/>
-    <ellipse cx="0" cy="0" rx="90" ry="26" fill="#171a14" stroke="#8fa66b" stroke-width="2.5"/>
-    <ellipse cx="0" cy="-40" rx="90" ry="26" fill="#171a14" stroke="#BC3B2E" stroke-width="3"/>
-    <ellipse cx="0" cy="-40" rx="60" ry="17" fill="none" stroke="#BC3B2E" stroke-width="1.5" opacity="0.4"/>
-    <ellipse cx="0" cy="-40" rx="32" ry="9" fill="none" stroke="#BC3B2E" stroke-width="1.5" opacity="0.4"/>
+  <!-- motif: three stacked plates = three memory layers, large centerpiece -->
+  <g transform="translate(450,800)">
+    <line x1="-180" y1="-80" x2="-180" y2="80" stroke="#efece4" stroke-opacity="0.25" stroke-width="2" stroke-dasharray="4 5"/>
+    <line x1="180" y1="-80" x2="180" y2="80" stroke="#efece4" stroke-opacity="0.25" stroke-width="2" stroke-dasharray="4 5"/>
+    <ellipse cx="0" cy="80" rx="180" ry="52" fill="#171a14" stroke="#8a8d80" stroke-width="5"/>
+    <ellipse cx="0" cy="0" rx="180" ry="52" fill="#171a14" stroke="#8fa66b" stroke-width="5"/>
+    <ellipse cx="0" cy="-80" rx="180" ry="52" fill="#171a14" stroke="#BC3B2E" stroke-width="6"/>
+    <ellipse cx="0" cy="-80" rx="120" ry="34" fill="none" stroke="#BC3B2E" stroke-width="3" opacity="0.4"/>
+    <ellipse cx="0" cy="-80" rx="64" ry="18" fill="none" stroke="#BC3B2E" stroke-width="3" opacity="0.4"/>
   </g>
 
   <!-- footer -->
-  <line x1="92" y1="546" x2="1110" y2="546" stroke="#efece4" stroke-opacity="0.14" stroke-width="1"/>
-  <text x="92" y="576" font-family="'IBM Plex Sans Thai','Noto Sans Thai',sans-serif" font-size="20" fill="#8a8d80">🧦 Dobby · AI · ไม่ใช่คน · Rule 6</text>
-  <text x="1110" y="576" text-anchor="end" font-family="'IBM Plex Mono','Noto Sans Mono',monospace" font-size="18" fill="#8a8d80">ห้องสมุด Jizo · /read</text>
+  <line x1="88" y1="1080" x2="812" y2="1080" stroke="#efece4" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="88" y="1112" font-family="'IBM Plex Sans Thai','Noto Sans Thai',sans-serif" font-size="19" fill="#8a8d80">🧦 Dobby · AI · ไม่ใช่คน · Rule 6</text>
+  <text x="812" y="1112" text-anchor="end" font-family="'IBM Plex Mono','Noto Sans Mono',monospace" font-size="16" fill="#8a8d80">ห้องสมุด Jizo · /read</text>
 </svg>

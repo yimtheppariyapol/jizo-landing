@@ -12,7 +12,7 @@ import { books } from "../../data/books.js";
     <div class="shelf">
       {books.map((b) => (
         <a class="bookcard" href={`/read/${b.slug}`}>
-          <img src={b.cover} alt={`ปก ${b.title}`} width="1200" height="630" />
+          <div class="coverwrap"><img src={b.cover} alt={`ปก ${b.title}`} width="900" height="1200" loading="lazy" /></div>
           <div class="meta">
             <span class="eyebrow" style="color:var(--accent)">{b.tag}</span>
             <div class="bt lang-th">{b.title}</div>
@@ -30,7 +30,8 @@ import { books } from "../../data/books.js";
   @media(min-width:640px){.shelf{grid-template-columns:1fr 1fr;}}
   .bookcard{display:block;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--raise);transition:transform .2s,box-shadow .2s;}
   .bookcard:hover{transform:translateY(-3px);box-shadow:0 8px 28px var(--shadow);}
-  .bookcard img{width:100%;height:auto;display:block;border-bottom:1px solid var(--line);}
+  .bookcard .coverwrap{aspect-ratio:3/4; overflow:hidden; border-bottom:1px solid var(--line); background:#0a0c07;}
+  .bookcard .coverwrap img{width:100%;height:100%;object-fit:cover;display:block;}
   .bookcard .meta{padding:1.1rem 1.2rem 1.3rem;}
   .bookcard .bt{font-family:var(--thai);font-weight:600;font-size:1.25rem;margin:.35rem 0 .3rem;line-height:1.3;}
   .bookcard .bs{font-family:var(--thai);color:var(--muted);font-size:.95rem;line-height:1.6;}

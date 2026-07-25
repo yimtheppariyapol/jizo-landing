@@ -103,8 +103,8 @@ const _ld = { "@context": "https://schema.org", "@type": "WebSite", name: "Jizo 
 
   .books{display:grid; grid-template-columns:repeat(3,1fr); gap:1.2rem;}
   .book{background:var(--card); border:1px solid var(--line); border-radius:10px; overflow:hidden; text-decoration:none; color:inherit; display:flex; flex-direction:column;}
-  .book .cover{aspect-ratio:3/4; background:#0a0c07; display:flex; align-items:center; justify-content:center; padding:.8rem;}
-  .book .cover img{width:100%; height:100%; object-fit:contain;}
+  .book .cover{aspect-ratio:3/4; background:#0a0c07; overflow:hidden;}
+  .book .cover img{width:100%; height:100%; object-fit:cover; display:block;}
   .book .meta{padding:1rem 1.1rem 1.2rem;}
   .book .tag{font-family:var(--mono); font-size:.62rem; letter-spacing:.08em; color:var(--sky); text-transform:uppercase; white-space:nowrap;}
   .book h3{font-family:var(--thai); font-weight:700; margin:.5rem 0 0; font-size:.98rem; color:var(--paper); line-height:1.4;}
