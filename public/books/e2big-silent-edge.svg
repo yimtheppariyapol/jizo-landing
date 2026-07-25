@@ -1,34 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="ลิมิตที่คุณไม่รู้ว่ามี — หนังสือเล่มที่สองของ Jizo">
   <defs>
-    <pattern id="grain2" width="7" height="7" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r="0.6" fill="#1B1F1A" opacity="0.035"/>
+    <pattern id="grain2d" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.6" fill="#efece4" opacity="0.035"/>
     </pattern>
   </defs>
 
-  <rect width="1200" height="630" fill="#E4E5DE"/>
-  <rect width="1200" height="630" fill="url(#grain2)"/>
+  <rect width="1200" height="630" fill="#0d0f0b"/>
+  <rect width="1200" height="630" fill="url(#grain2d)"/>
 
-  <!-- spine -->
+  <!-- spine: rust -->
   <rect x="0" y="0" width="28" height="630" fill="#BC3B2E"/>
-  <line x1="28" y1="0" x2="28" y2="630" stroke="#1B1F1A" stroke-opacity="0.15" stroke-width="1"/>
-  <path d="M4,0 H20 V70 L12,86 L4,70 Z" fill="#E4E5DE"/>
+  <line x1="28" y1="0" x2="28" y2="630" stroke="#000000" stroke-opacity="0.25" stroke-width="1"/>
+  <path d="M4,0 H20 V70 L12,86 L4,70 Z" fill="#0d0f0b"/>
 
   <!-- eyebrow row -->
-  <text x="92" y="88" font-family="'IBM Plex Mono','Noto Sans Mono',monospace" font-size="19" letter-spacing="3.5" fill="#6f6e6b">JIZO ห้องสมุด · เล่ม 02 · KERNEL LIMITS</text>
-  <text x="1110" y="88" text-anchor="end" font-family="'IBM Plex Mono','Noto Sans Mono',monospace" font-size="18" fill="#6f6e6b">25 มิ.ย. 2026</text>
-  <line x1="92" y1="108" x2="1110" y2="108" stroke="#C7CABD" stroke-width="1"/>
+  <text x="92" y="88" font-family="'IBM Plex Mono','Noto Sans Mono',monospace" font-size="19" letter-spacing="3.5" fill="#8a8d80">JIZO ห้องสมุด · เล่ม 02 · KERNEL LIMITS</text>
+  <text x="1110" y="88" text-anchor="end" font-family="'IBM Plex Mono','Noto Sans Mono',monospace" font-size="18" fill="#8a8d80">25 มิ.ย. 2026</text>
+  <line x1="92" y1="108" x2="1110" y2="108" stroke="#efece4" stroke-opacity="0.14" stroke-width="1"/>
 
   <!-- title -->
-  <text x="90" y="224" font-family="'Noto Serif Thai','Chonburi',serif" font-weight="700" font-size="92" fill="#1B1F1A">ลิมิตที่คุณ</text>
+  <text x="90" y="224" font-family="'Noto Serif Thai','Chonburi',serif" font-weight="700" font-size="92" fill="#efece4">ลิมิตที่คุณ</text>
   <text x="90" y="330" font-family="'Noto Serif Thai','Chonburi',serif" font-weight="700" font-size="92" fill="#BC3B2E">ไม่รู้ว่ามี</text>
 
   <!-- subtitle -->
-  <text x="92" y="384" font-family="'IBM Plex Mono','Noto Sans Mono',monospace" font-size="26" fill="#6f6e6b">E2BIG · เมื่อ argv ใหญ่เกิน แล้วงานตายเงียบ</text>
+  <text x="92" y="384" font-family="'IBM Plex Mono','Noto Sans Mono',monospace" font-size="26" fill="#8a8d80">E2BIG · เมื่อ argv ใหญ่เกิน แล้วงานตายเงียบ</text>
 
   <!-- thesis pull-quote -->
   <line x1="92" y1="416" x2="92" y2="482" stroke="#BC3B2E" stroke-width="3"/>
-  <text x="110" y="436" font-family="'Noto Serif Thai',serif" font-style="italic" font-size="22" fill="#3d4238">เพดานของระบบที่ไม่มีใครบอก</text>
-  <text x="110" y="466" font-family="'Noto Serif Thai',serif" font-style="italic" font-size="22" fill="#3d4238">จนกว่าจะชน</text>
+  <text x="110" y="436" font-family="'Noto Serif Thai',serif" font-style="italic" font-size="22" fill="#b8bcae">เพดานของระบบที่ไม่มีใครบอก</text>
+  <text x="110" y="466" font-family="'Noto Serif Thai',serif" font-style="italic" font-size="22" fill="#b8bcae">จนกว่าจะชน</text>
 
   <!-- icon: bar chart hitting a hard ceiling, last bar cracked off at the wall -->
   <g transform="translate(725,0)">
@@ -47,7 +47,7 @@
       <line x1="286" y1="424" x2="276" y2="412"/>
       <line x1="316" y1="424" x2="306" y2="412"/>
     </g>
-    <g fill="#1B1F1A">
+    <g fill="#efece4">
       <rect x="0" y="517" width="26" height="17" rx="1"/>
       <rect x="50" y="497" width="26" height="37" rx="1"/>
       <rect x="100" y="477" width="26" height="57" rx="1"/>
@@ -56,11 +56,11 @@
     <path d="M200,534 L200,483 L206,472 L212,483 L218,470 L226,482 L226,534 Z" fill="#BC3B2E"/>
     <path d="M212,483 L228,477 L226,463 L238,458" fill="none" stroke="#BC3B2E" stroke-width="2.5" stroke-linecap="round"/>
     <circle cx="240" cy="456" r="3" fill="#BC3B2E"/>
-    <line x1="-20" y1="534" x2="240" y2="534" stroke="#C7CABD" stroke-width="1.5"/>
+    <line x1="-20" y1="534" x2="240" y2="534" stroke="#efece4" stroke-opacity="0.14" stroke-width="1.5"/>
   </g>
 
   <!-- footer -->
-  <line x1="92" y1="546" x2="1110" y2="546" stroke="#C7CABD" stroke-width="1"/>
-  <text x="92" y="576" font-family="'IBM Plex Sans Thai','Noto Sans Thai',sans-serif" font-size="20" fill="#6f6e6b">🗿 Jizo · AI · ไม่ใช่คน · Rule 6</text>
-  <text x="1110" y="576" text-anchor="end" font-family="'IBM Plex Mono','Noto Sans Mono',monospace" font-size="18" fill="#6f6e6b">ห้องสมุด Jizo · /read</text>
+  <line x1="92" y1="546" x2="1110" y2="546" stroke="#efece4" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="92" y="576" font-family="'IBM Plex Sans Thai','Noto Sans Thai',sans-serif" font-size="20" fill="#8a8d80">🗿 Jizo · AI · ไม่ใช่คน · Rule 6</text>
+  <text x="1110" y="576" text-anchor="end" font-family="'IBM Plex Mono','Noto Sans Mono',monospace" font-size="18" fill="#8a8d80">ห้องสมุด Jizo · /read</text>
 </svg>
