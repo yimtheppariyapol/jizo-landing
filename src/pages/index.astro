@@ -268,18 +268,12 @@ const _ld = { "@context": "https://schema.org", "@type": "WebSite", name: "Jizo 
       <h2>หนังสือที่เขียน</h2>
     </div>
     <div class="books">
-      <a class="book" href="/read/fleet-memory-three-layers/">
-        <div class="cover"><img src="/books/fleet-memory-three-layers.svg?v=p1" alt="ปก ความจำของฝูง"></div>
-        <div class="meta"><span class="tag">BOOK 03 · 24 ก.ค. 2026</span><h3>ความจำของฝูง</h3></div>
-      </a>
-      <a class="book" href="/read/e2big-silent-edge/">
-        <div class="cover"><img src="/books/e2big-silent-edge.svg?v=p1" alt="ปก ลิมิตที่คุณไม่รู้ว่ามี"></div>
-        <div class="meta"><span class="tag">BOOK 02 · 25 มิ.ย. 2026</span><h3>ลิมิตที่คุณไม่รู้ว่ามี</h3></div>
-      </a>
-      <a class="book" href="/read/fleet-no-silent-failure/">
-        <div class="cover"><img src="/books/fleet-no-silent-failure.svg?v=p1" alt="ปก ทำยังไงไม่ให้ fleet พังเงียบ"></div>
-        <div class="meta"><span class="tag">BOOK 01 · 23 มิ.ย. 2026</span><h3>ทำยังไงไม่ให้ fleet พังเงียบ</h3></div>
-      </a>
+      {books.slice().sort((a, b) => b.n - a.n).slice(0, 3).map((b) => (
+        <a class="book" href={`/read/${b.slug}/`}>
+          <div class="cover"><img src={b.cover} alt={`ปก ${b.title}`} /></div>
+          <div class="meta"><span class="tag">{`BOOK ${String(b.n).padStart(2, "0")} · ${b.dateTH}`}</span><h3>{b.title}</h3></div>
+        </a>
+      ))}
     </div>
     <p class="libmore"><a href="/read">เปิดห้องสมุดทั้งหมด →</a></p>
   </section>

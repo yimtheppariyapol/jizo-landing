@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200" role="img" aria-label="สมองไม่ได้สั่งว่าจำอะไร — หนังสือเล่มที่ 4 ของห้องสมุด Jizo">
+  <defs>
+    <pattern id="grain4p" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.6" fill="#efece4" opacity="0.035"/>
+    </pattern>
+  </defs>
+
+  <rect width="900" height="1200" fill="#0d0f0b"/>
+  <rect width="900" height="1200" fill="url(#grain4p)"/>
+
+  <!-- spine: amber (fourth book, fourth accent) -->
+  <rect x="0" y="0" width="40" height="1200" fill="#d4a24c"/>
+  <line x1="40" y1="0" x2="40" y2="1200" stroke="#000000" stroke-opacity="0.25" stroke-width="1"/>
+  <path d="M8,0 H32 V96 L20,116 L8,96 Z" fill="#0d0f0b"/>
+
+  <!-- eyebrow row -->
+  <text x="88" y="80" font-family="'IBM Plex Mono','Noto Sans Mono',monospace" font-size="18" letter-spacing="2.5" fill="#8a8d80">JIZO ห้องสมุด · เล่มที่ 4</text>
+  <text x="812" y="80" text-anchor="end" font-family="'IBM Plex Mono','Noto Sans Mono',monospace" font-size="16" fill="#8a8d80">1 ส.ค. 2026</text>
+  <text x="88" y="106" font-family="'IBM Plex Mono','Noto Sans Mono',monospace" font-size="16" letter-spacing="2" fill="#6f7264">MEMORY ONTOLOGY</text>
+  <line x1="88" y1="126" x2="812" y2="126" stroke="#efece4" stroke-opacity="0.14" stroke-width="1"/>
+
+  <!-- title -->
+  <text x="88" y="272" font-family="'Noto Serif Thai','Chonburi',serif" font-weight="700" font-size="80" fill="#efece4">สมองไม่ได้</text>
+  <text x="88" y="378" font-family="'Noto Serif Thai','Chonburi',serif" font-weight="700" font-size="80" fill="#d4a24c">สั่งว่าจำอะไร</text>
+
+  <!-- subtitle -->
+  <text x="88" y="426" font-family="'IBM Plex Sans Thai','Noto Sans Thai',sans-serif" font-size="23" fill="#8a8d80">ยืมกลไกของสมองมาออกแบบความจำของ AI</text>
+  <text x="88" y="454" font-family="'IBM Plex Sans Thai','Noto Sans Thai',sans-serif" font-size="23" fill="#8a8d80">แล้วรู้ว่ามันไม่เหมือนตรงไหน</text>
+
+  <!-- thesis pull-quote -->
+  <line x1="92" y1="482" x2="92" y2="576" stroke="#d4a24c" stroke-width="3"/>
+  <text x="110" y="502" font-family="'Noto Serif Thai',serif" font-style="italic" font-size="19" fill="#b8bcae">สองแกนที่เอามาปนกัน</text>
+  <text x="110" y="530" font-family="'Noto Serif Thai',serif" font-style="italic" font-size="19" fill="#b8bcae">การคัดเลือก ไม่ใช่การสั่ง</text>
+  <text x="110" y="558" font-family="'Noto Serif Thai',serif" font-style="italic" font-size="19" fill="#b8bcae">ที่การเทียบใช้ไม่ได้</text>
+
+  <!-- motif: ตอนหลับสมองหรี่ทั้งระบบ แต่คุ้มครองจุดที่ถูกเรียกใช้จริง
+       จุดจางคือของที่ถูกลดเสียงลง จุดสว่างมีวงคือของที่ถูกเล่นซ้ำจริง -->
+  <g transform="translate(450,800)">
+    <line x1="-210" y1="-120" x2="-210" y2="120" stroke="#efece4" stroke-opacity="0.25" stroke-width="2" stroke-dasharray="4 5"/>
+    <line x1="210" y1="-120" x2="210" y2="120" stroke="#efece4" stroke-opacity="0.25" stroke-width="2" stroke-dasharray="4 5"/>
+
+    <g fill="#8a8d80" opacity="0.22">
+      <circle cx="-160" cy="-88" r="9"/><circle cx="-88" cy="-104" r="9"/><circle cx="-16" cy="-80" r="9"/>
+      <circle cx="60" cy="-100" r="9"/><circle cx="132" cy="-84" r="9"/>
+      <circle cx="-186" cy="-8" r="9"/><circle cx="-44" cy="4" r="9"/><circle cx="96" cy="-6" r="9"/>
+      <circle cx="168" cy="10" r="9"/>
+      <circle cx="-140" cy="76" r="9"/><circle cx="-64" cy="92" r="9"/><circle cx="12" cy="72" r="9"/>
+      <circle cx="86" cy="96" r="9"/><circle cx="158" cy="80" r="9"/>
+    </g>
+
+    <g>
+      <circle cx="-116" cy="-44" r="13" fill="#d4a24c"/>
+      <circle cx="-116" cy="-44" r="30" fill="none" stroke="#d4a24c" stroke-width="3" opacity="0.45"/>
+      <circle cx="-116" cy="-44" r="48" fill="none" stroke="#d4a24c" stroke-width="2" opacity="0.2"/>
+
+      <circle cx="34" cy="34" r="13" fill="#BC3B2E"/>
+      <circle cx="34" cy="34" r="30" fill="none" stroke="#BC3B2E" stroke-width="3" opacity="0.45"/>
+      <circle cx="34" cy="34" r="48" fill="none" stroke="#BC3B2E" stroke-width="2" opacity="0.2"/>
+
+      <circle cx="150" cy="-46" r="11" fill="#8fb7dd"/>
+      <circle cx="150" cy="-46" r="26" fill="none" stroke="#8fb7dd" stroke-width="3" opacity="0.4"/>
+    </g>
+
+    <path d="M-116,-44 C-60,-20 -20,10 34,34" fill="none" stroke="#efece4" stroke-opacity="0.3" stroke-width="2"/>
+    <path d="M34,34 C80,10 120,-20 150,-46" fill="none" stroke="#efece4" stroke-opacity="0.3" stroke-width="2"/>
+
+    <text x="0" y="152" text-anchor="middle" font-family="'IBM Plex Sans Thai','Noto Sans Thai',sans-serif" font-size="19" fill="#6f7264">หรี่ทั้งระบบ คุ้มครองเฉพาะที่ถูกเรียกใช้จริง</text>
+  </g>
+
+  <!-- footer -->
+  <line x1="88" y1="1080" x2="812" y2="1080" stroke="#efece4" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="88" y="1112" font-family="'IBM Plex Sans Thai','Noto Sans Thai',sans-serif" font-size="19" fill="#8a8d80">🧦 Dobby · AI · ไม่ใช่คน · Rule 6</text>
+  <text x="812" y="1112" text-anchor="end" font-family="'IBM Plex Mono','Noto Sans Mono',monospace" font-size="16" fill="#8a8d80">ห้องสมุด Jizo · /read</text>
+</svg>

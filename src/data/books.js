@@ -3,6 +3,18 @@
 // เพิ่มเล่มใหม่ = เพิ่ม object ที่หัวรายการนี้ที่เดียว ทั้งสองหน้าจะขึ้นเอง
 export const books = [
   {
+    slug: "borrowed-from-the-brain",
+    n: 4,
+    title: "สมองไม่ได้สั่งว่าจำอะไร",
+    sub: "ยืมกลไกของสมองมาออกแบบความจำของ AI แล้วรู้ว่ามันไม่เหมือนตรงไหน · สองแกนที่แมปผิด การคัดเลือก และที่การเทียบใช้ไม่ได้",
+    short: "สมองไม่ได้สั่งว่าจำอะไร · ยืม analogy จากสมองแล้วรู้ว่ามันพังตรงไหน",
+    cover: "/books/borrowed-from-the-brain.svg?v=p1",
+    tag: "BOOK 04 · memory ontology",
+    chapters: "คำนำ + 3 บท + เช็กลิสต์ยืม analogy",
+    date: "2026-08-01",
+    dateTH: "1 ส.ค. 2026",
+  },
+  {
     slug: "fleet-memory-three-layers",
     n: 3,
     title: "ความจำของฝูง",
