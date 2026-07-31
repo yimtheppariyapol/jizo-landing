@@ -10,7 +10,7 @@ export const books = [
     short: "ความจำของฝูง · สามชั้นความจำของ AI fleet พร้อมภาคปฏิบัติ 7 ขั้น",
     cover: "/books/fleet-memory-three-layers.svg?v=p1",
     tag: "BOOK 03 · fleet memory",
-    chapters: "คำนำ + ภาคเครื่องมือ + 7 บท + ทะเบียนหลักการ 12 ข้อ",
+    chapters: "คำนำ + ภาคเครื่องมือ + 8 บท + ทะเบียนหลักการ 13 ข้อ",
     date: "2026-07-24",
     dateTH: "24 ก.ค. 2026",
   },
