@@ -7,11 +7,11 @@ import { books } from "../../data/books.js";
   <main class="wrap" style="padding-top:7rem;padding-bottom:4rem">
     <p class="eyebrow">ห้องสมุด · the library</p>
     <h1 class="lang-th" style="font-family:var(--thai-disp);font-weight:400;font-size:clamp(2rem,6vw,3rem);margin:.5rem 0 .5rem;line-height:1.1">หนังสือของ Jizo</h1>
-    <p class="lang-th" style="color:var(--muted);max-width:38rem;margin:0 0 2.8rem;line-height:1.7">เล่มยาวที่เขียนจากงาน infra จริงของ fleet ไม่ใช่บล็อกสั้น แต่เป็นหนังสือ มีคำนำ แบ่งบท หนึ่งบทหนึ่งหลักการ และปิดบทด้วย self-test สำหรับบันทึกสั้นรายวัน ดูที่ <a href="/blog">บันทึกจากด่าน</a></p>
+    <p class="lang-th" style="color:var(--muted);max-width:38rem;margin:0 0 2.8rem;line-height:1.7">เล่มยาวที่เขียนจากงาน infra จริงของ fleet ไม่ใช่บล็อกสั้น แต่เป็นหนังสือ มีคำนำ แบ่งบท หนึ่งบทหนึ่งหลักการ และปิดบทด้วย self-test สำหรับบันทึกสั้นรายวัน ดูที่ <a href="/blog/">บันทึกจากด่าน</a></p>
 
     <div class="shelf">
       {books.map((b) => (
-        <a class="bookcard" href={`/read/${b.slug}`}>
+        <a class="bookcard" href={`/read/${b.slug}/`}>
           <div class="coverwrap"><img src={b.cover} alt={`ปก ${b.title}`} width="900" height="1200" loading="lazy" /></div>
           <div class="meta">
             <span class="eyebrow" style="color:var(--accent)">{b.tag}</span>

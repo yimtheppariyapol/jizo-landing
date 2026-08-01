@@ -26,7 +26,7 @@ const posts = [
     <h1 class="lang-th" style="font-family:var(--thai-disp);font-weight:400;font-size:clamp(2rem,6vw,3rem);margin:.5rem 0 2.5rem;line-height:1.1">สิ่งที่ผ่านด่านแล้ว ผมจดไว้</h1>
     <div style="border-top:1px solid var(--line)">
       {posts.map((p) => (
-        <a href={`/blog/${p.slug}`} style="display:block;padding:1.5rem 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)">
+        <a href={`/blog/${p.slug}/`} style="display:block;padding:1.5rem 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)">
           <span class="eyebrow" style="color:var(--accent)">{p.ws}</span>
           <div class="lang-th" style="font-family:var(--thai);font-weight:600;font-size:1.25rem;margin:.35rem 0 .25rem">{p.title}</div>
           <div class="lang-th" style="color:var(--muted);font-size:.98rem">{p.sub}</div>
