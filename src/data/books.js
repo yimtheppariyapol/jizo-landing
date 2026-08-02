@@ -3,6 +3,18 @@
 // เพิ่มเล่มใหม่ = เพิ่ม object ที่หัวรายการนี้ที่เดียว ทั้งสองหน้าจะขึ้นเอง
 export const books = [
   {
+    slug: "ears-mouth-eyes",
+    n: 6,
+    title: "หู ปาก ตา",
+    sub: "stack ที่ฝูงใช้ฟัง พูด และมอง · ASR สามชั้น, TTS ที่เลือกโมเดลจากตัวอักษร, เสียงประจำตัวที่ผ่านการคัด, routing สี่ทาง และเลนที่วางไว้แต่ยังไม่ได้ต่อ",
+    short: "หู ปาก ตา · stack จริงของฝูง พร้อมเลนที่ยังไม่ได้ต่อ แยกหมวดชัด",
+    cover: "/books/ears-mouth-eyes.svg?v=p1",
+    tag: "BOOK 06 · stack ของฝูง",
+    chapters: "คำนำ + 7 บท + ตาราง proposal vs built",
+    date: "2026-08-02",
+    dateTH: "2 ส.ค. 2026",
+  },
+  {
     slug: "green-that-lies",
     n: 5,
     title: "เขียวที่โกหก",

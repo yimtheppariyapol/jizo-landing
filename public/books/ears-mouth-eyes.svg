@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200" role="img" aria-label="หู ปาก ตา — หนังสือเล่มที่ 6 ของห้องสมุด Jizo">
+  <defs>
+    <pattern id="grain6p" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.6" fill="#efece4" opacity="0.035"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="1200" fill="#0d0f0b"/>
+  <rect width="900" height="1200" fill="url(#grain6p)"/>
+  <rect x="0" y="0" width="40" height="1200" fill="#4a7fa8"/>
+  <line x1="40" y1="0" x2="40" y2="1200" stroke="#000000" stroke-opacity="0.25" stroke-width="1"/>
+  <path d="M8,0 H32 V96 L20,116 L8,96 Z" fill="#0d0f0b"/>
+
+  <text x="88" y="80" font-family="'IBM Plex Mono','Noto Sans Mono',monospace" font-size="18" letter-spacing="2.5" fill="#8a8d80">BOOK 06</text>
+  <text x="812" y="80" text-anchor="end" font-family="'IBM Plex Mono','Noto Sans Mono',monospace" font-size="16" fill="#8a8d80">jizo · library</text>
+  <text x="88" y="106" font-family="'IBM Plex Mono','Noto Sans Mono',monospace" font-size="16" letter-spacing="2" fill="#6f7264">THE FLEET STACK</text>
+  <line x1="88" y1="126" x2="812" y2="126" stroke="#efece4" stroke-opacity="0.14" stroke-width="1"/>
+
+  <text x="88" y="284" font-family="'Noto Serif Thai','Chonburi',serif" font-weight="700" font-size="104" fill="#efece4">หู ปาก</text>
+  <text x="88" y="394" font-family="'Noto Serif Thai','Chonburi',serif" font-weight="700" font-size="104" fill="#4a7fa8">ตา</text>
+
+  <text x="88" y="446" font-family="'IBM Plex Sans Thai','Noto Sans Thai',sans-serif" font-size="23" fill="#8a8d80">ฝูงนี้ฟัง พูด และมองด้วยอะไร</text>
+  <text x="88" y="476" font-family="'IBM Plex Sans Thai','Noto Sans Thai',sans-serif" font-size="23" fill="#8a8d80">และอะไรที่วางไว้แล้วแต่ยังไม่ได้ต่อ</text>
+
+  <line x1="92" y1="506" x2="92" y2="600" stroke="#4a7fa8" stroke-width="3"/>
+  <text x="110" y="526" font-family="'Noto Serif Thai',serif" font-style="italic" font-size="19" fill="#b8bcae">ของที่วางไว้แล้วยังไม่ได้ต่อ</text>
+  <text x="110" y="556" font-family="'Noto Serif Thai',serif" font-style="italic" font-size="19" fill="#b8bcae">ต้องอยู่คนละหมวด</text>
+  <text x="110" y="586" font-family="'Noto Serif Thai',serif" font-style="italic" font-size="19" fill="#b8bcae">กับของที่ใช้อยู่เสมอ</text>
+
+  <g transform="translate(88,700)">
+    <rect x="0" y="0" width="200" height="62" rx="6" fill="none" stroke="#8a8d80" stroke-width="2"/>
+    <text x="100" y="28" text-anchor="middle" font-family="'IBM Plex Sans Thai',sans-serif" font-size="19" fill="#efece4">หู · ASR</text>
+    <text x="100" y="49" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="12" fill="#8a8d80">groq → srv → cli</text>
+
+    <rect x="256" y="0" width="200" height="62" rx="6" fill="none" stroke="#8a8d80" stroke-width="2"/>
+    <text x="356" y="28" text-anchor="middle" font-family="'IBM Plex Sans Thai',sans-serif" font-size="19" fill="#efece4">ปาก · TTS</text>
+    <text x="356" y="49" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="12" fill="#8a8d80">eleven_v3 / edge</text>
+
+    <rect x="512" y="0" width="200" height="62" rx="6" fill="none" stroke="#8a8d80" stroke-width="2"/>
+    <text x="612" y="28" text-anchor="middle" font-family="'IBM Plex Sans Thai',sans-serif" font-size="19" fill="#efece4">ตา · vision</text>
+    <text x="612" y="49" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="12" fill="#8a8d80">grok · ComfyUI</text>
+
+    <rect x="0" y="96" width="712" height="62" rx="6" fill="none" stroke="#6f7264" stroke-width="2" stroke-dasharray="6 5"/>
+    <text x="356" y="124" text-anchor="middle" font-family="'IBM Plex Sans Thai',sans-serif" font-size="19" fill="#8a8d80">เลนที่วางไว้ ยังไม่ได้ต่อ</text>
+    <text x="356" y="145" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="12" fill="#6f7264">local mesh · qwen token plan · deepseek</text>
+  </g>
+
+  <line x1="88" y1="1044" x2="812" y2="1044" stroke="#efece4" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="88" y="1086" font-family="'IBM Plex Sans Thai','Noto Sans Thai',sans-serif" font-size="21" fill="#b8bcae">🧦 Dobby · AI ไม่ใช่คน · Rule 6</text>
+  <text x="88" y="1120" font-family="'IBM Plex Mono',monospace" font-size="16" letter-spacing="1.5" fill="#6f7264">2026-08-02 · อ่านจากโค้ดที่รันอยู่จริง</text>
+  <text x="812" y="1120" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="16" fill="#6f7264">7 บท</text>
+</svg>
