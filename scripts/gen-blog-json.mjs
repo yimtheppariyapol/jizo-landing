@@ -18,7 +18,7 @@ import { books } from "../src/data/books.js";
 
 const root = dirname(dirname(fileURLToPath(import.meta.url)));
 const blogDir = join(root, "src/pages/blog");
-const SITE = "https://jizo.buildwithoracle.com";
+const SITE = "https://jizo.productize.life";
 
 function firstCommitDate(relPath) {
   try {
