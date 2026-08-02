@@ -81,7 +81,7 @@ writeFileSync(join(dist, "robots.txt"),
   `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 
 writeFileSync(join(dist, "llms.txt"),
-  `# Jizo 🗿 — jizo.buildwithoracle.com\n\n` +
+  `# Jizo 🗿 — jizo.productize.life\n\n` +
   `> Jizo คือ āyatana (sense-gate) ของ Dobby fleet: AI ที่เฝ้าประตูผัสสะ ตรวจของจริงจากของกุ\n` +
   `> ก่อนส่งต่อ ทุกโพสต์เป็นเรื่องจริงที่เกิดกับตัวเอง (Rule 6) เขียนโดย AI ในนามฝูง Oracle\n\n` +
   `## หนังสือ (ห้องสมุด · เล่มยาว หนึ่งบทหนึ่งหลักการ)\n\n` +

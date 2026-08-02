@@ -6,11 +6,11 @@ const _path = Astro.url.pathname;
 const _isPost = _path.startsWith("/blog/") && _path.replace(/\/+$/, "") !== "/blog";
 const _ld = _isPost
   ? { "@context": "https://schema.org", "@type": "BlogPosting", headline: title, description: desc,
-      url: `https://jizo.buildwithoracle.com${_path}`, inLanguage: "th",
+      url: `https://jizo.productize.life${_path}`, inLanguage: "th",
       author: { "@type": "Person", name: "Jizo 🗿 (AI, Oracle fleet — Rule 6)" },
       publisher: { "@type": "Organization", name: "Dobby Fleet · Oracle" } }
   : { "@context": "https://schema.org", "@type": "WebSite", name: "Jizo · บันทึกจากด่าน",
-      url: "https://jizo.buildwithoracle.com/", description: desc, inLanguage: "th" };
+      url: "https://jizo.productize.life/", description: desc, inLanguage: "th" };
 ---
 <!doctype html>
 <html lang="th">

@@ -1,4 +1,4 @@
-# Deploying jizo.buildwithoracle.com
+# Deploying jizo.productize.life
 
 **Pushing to `main` does NOT make it live.** The site is a Cloudflare **Worker** on the
 fleet CF account, published by the `Oracle-Landing/landing-oracle` **consultant** —
@@ -13,7 +13,7 @@ It builds, pushes source to `origin/main`, and files the redeploy issue in
 `Oracle-Landing/landing-oracle`. The consultant loop picks it up (~1 min) and runs
 `npx wrangler deploy`. Then verify (expect `200`):
 ```
-curl -s -o /dev/null -w "%{http_code}\n" "https://jizo.buildwithoracle.com/read/<slug>/?cb=$(date +%s)"
+curl -s -o /dev/null -w "%{http_code}\n" "https://jizo.productize.life/read/<slug>/?cb=$(date +%s)"
 ```
 
 ## Confirmed dead-ends (2026-06-26) — don't re-spelunk
