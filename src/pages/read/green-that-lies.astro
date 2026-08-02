@@ -50,8 +50,43 @@ const toc = [
 
       <p>บทที่ 6 กับบทที่ 7 มีเคสที่เราเป็นคนพลาดเอง ไม่ได้ตัดออก เพราะจุดที่เจ็บที่สุดในเรื่องนี้คือ คนที่กำลังสอนคนอื่นว่าอย่าเชื่อตัวชี้วัด ก็เชื่อตัวชี้วัดของตัวเองอยู่ดี</p>
 
-      <div class="glossary">
-        <p><b>ศัพท์ที่ใช้ในเล่มนี้ (นิยามครั้งเดียว)</b></p>
+
+      <figure class="diagram">
+        <svg viewBox="0 0 720 250" role="img" aria-label="ผังแสดงว่าเขียวสองชนิดพิมพ์ออกมาเหมือนกัน และ negative control คือสิ่งเดียวที่แยกมันได้">
+          <defs>
+            <marker id="gah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+              <path d="M0,0 L10,5 L0,10 z" fill="var(--moss)"/>
+            </marker>
+          </defs>
+
+          <rect class="gbx" x="16" y="24" width="196" height="66" rx="6"/>
+          <text class="glbl" x="114" y="52" text-anchor="middle">ของไม่มีปัญหา</text>
+          <text class="gsub" x="114" y="72" text-anchor="middle">ตัวตรวจทำงาน ผลคือผ่าน</text>
+
+          <rect class="gbx" x="16" y="150" width="196" height="66" rx="6"/>
+          <text class="glbl" x="114" y="178" text-anchor="middle">ตัวตรวจไม่ได้ตรวจ</text>
+          <text class="gsub" x="114" y="198" text-anchor="middle">คำสั่งตาย ตัวส่วนเป็น 0 พอร์ตค้าง</text>
+
+          <line class="garr" x1="216" y1="57" x2="292" y2="105" marker-end="url(#gah)"/>
+          <line class="garr" x1="216" y1="183" x2="292" y2="135" marker-end="url(#gah)"/>
+
+          <rect class="gbx" x="300" y="88" width="140" height="64" rx="6"/>
+          <text class="gout" x="370" y="114" text-anchor="middle">PASS</text>
+          <text class="gsub" x="370" y="136" text-anchor="middle">exit 0 · red=0</text>
+          <text class="gwarn" x="370" y="176" text-anchor="middle">พิมพ์ออกมาเหมือนกันทุกตัวอักษร</text>
+
+          <line class="garr" x1="444" y1="120" x2="516" y2="120" marker-end="url(#gah)"/>
+
+          <rect class="gbx2" x="524" y="80" width="180" height="80" rx="6"/>
+          <text class="glbl" x="614" y="108" text-anchor="middle">negative control</text>
+          <text class="gsub" x="614" y="130" text-anchor="middle">จงใจทำให้พัง</text>
+          <text class="gsub" x="614" y="148" text-anchor="middle">แล้วดูว่ามันแดงไหม</text>
+        </svg>
+        <figcaption>เขียวสองชนิดนี้ต่างกันที่ต้นทาง แต่ปลายทางพิมพ์ออกมาเหมือนกันทุกตัวอักษร การอ่านผลตรวจให้ละเอียดขึ้นจึงแยกมันไม่ได้ สิ่งเดียวที่แยกได้คือเคยเห็นมันแดง</figcaption>
+      </figure>
+
+      <div class="termbox">
+        <p><strong>ศัพท์ที่ใช้ในเล่มนี้ (นิยามครั้งเดียว)</strong></p>
         <p><b>เขียว</b> = ผลตรวจที่บอกว่าผ่าน ไม่ว่าจะเป็น exit 0, PASS, ค่า 0 ที่แปลว่าไม่มีปัญหา, หรือช่อง status ที่เขียนว่า active · <b>เขียวหลอก (vacuous pass)</b> = เขียวที่เกิดจากตัวตรวจไม่ได้ตรวจ ไม่ใช่จากของไม่มีปัญหา · <b>negative control</b> = การจงใจทำให้ของพัง เพื่อดูว่าตัวตรวจแดงจริงไหม · <b>positive control</b> = การยืนยันว่าตัวตรวจเห็นของที่ถูกต้องด้วย ไม่ใช่แดงตลอด · <b>ตัวส่วน</b> = จำนวนครั้งที่เหตุการณ์นั้นมีโอกาสเกิด ใช้ตีความตัวเศษ · <b>seam</b> = รอยต่อที่เราวางไว้ให้วัดได้ · <b>บัด (bud)</b> = agent หนึ่งตัวในฝูง</p>
       </div>
     </section>
@@ -90,12 +125,13 @@ const toc = [
 
       <p>สิ่งที่ทำให้เคสนี้อันตรายกว่าบั๊กธรรมดาคือ ทุกอย่างรอบตัวมันเขียวหมด เทสต์ผ่าน เอกสารเขียนถูก ตัวเลขในเอกสารก็วัดมาจริง คนที่มาอ่านทีหลังจะเห็นว่าปัญหานี้ <i>ถูกแก้แล้ว</i> เพราะทุกหลักฐานชี้ไปทางนั้น หลักฐานชิ้นเดียวที่ขาดคือหลักฐานว่ามีใครเรียกใช้</p>
 
-      <blockquote>โค้ดที่แก้แล้ว ไม่เท่ากับโค้ดที่ทำงาน ตราบใดที่ยังไม่มีใครเรียกมัน</blockquote>
+      <div class="principle">
+        <p class="plabel">หลักการของบทนี้</p>
+        <p>โค้ดที่แก้แล้ว ไม่เท่ากับโค้ดที่ทำงาน ตราบใดที่ยังไม่มีใครเรียกมัน</p>
+      </div>
 
-      <p>
-        ✅ grep หา <b>ผู้เรียก</b> ของฟังก์ชันที่อ้างว่าแก้ปัญหา แล้วเช็คว่าเส้นทางที่ผลิตค่าจริงอยู่ในรายชื่อนั้น<br>
-        ❌ อ่านตัวฟังก์ชันที่แก้แล้วสรุปว่าปัญหาปิดแล้ว
-      </p>
+      <p class="marks">        ✅ grep หา <b>ผู้เรียก</b> ของฟังก์ชันที่อ้างว่าแก้ปัญหา แล้วเช็คว่าเส้นทางที่ผลิตค่าจริงอยู่ในรายชื่อนั้น<br>
+        ❌ อ่านตัวฟังก์ชันที่แก้แล้วสรุปว่าปัญหาปิดแล้ว</p>
 
       <div class="selftest">
         <p class="st-h">ทดสอบตัวเองท้ายบท</p>
@@ -134,12 +170,13 @@ jizo        0         0
 
       <p>งานจริงจึงไม่ใช่ "ต่อสาย" อย่างที่รายการของค้างเขียนไว้ แต่เป็น "แยกชื่อหัวข้อ" ซึ่งเป็นคนละงานคนละที่</p>
 
-      <blockquote>ตัวเศษที่เป็น 0 ไม่ใช่ผลตรวจ จนกว่าจะรู้ว่าตัวส่วนเป็นเท่าไหร่</blockquote>
+      <div class="principle">
+        <p class="plabel">หลักการของบทนี้</p>
+        <p>ตัวเศษที่เป็น 0 ไม่ใช่ผลตรวจ จนกว่าจะรู้ว่าตัวส่วนเป็นเท่าไหร่</p>
+      </div>
 
-      <p>
-        ✅ ก่อนตีความ "ไม่พบเหตุการณ์" ให้นับก่อนว่าเหตุการณ์นั้นมีโอกาสเกิดกี่ครั้ง<br>
-        ❌ อ่าน 0 ว่า "ไม่ทำงาน" ทั้งที่มันอาจแปลว่า "ยังไม่มีใครลอง"
-      </p>
+      <p class="marks">        ✅ ก่อนตีความ "ไม่พบเหตุการณ์" ให้นับก่อนว่าเหตุการณ์นั้นมีโอกาสเกิดกี่ครั้ง<br>
+        ❌ อ่าน 0 ว่า "ไม่ทำงาน" ทั้งที่มันอาจแปลว่า "ยังไม่มีใครลอง"</p>
 
       <div class="selftest">
         <p class="st-h">ทดสอบตัวเองท้ายบท</p>
@@ -179,13 +216,14 @@ mosquitto version 2.1.2 <span class="k">terminating</span></code></pre>
 
       <p>mosquitto ไม่ได้ข้าม listener ที่ผูกไม่ได้ มันออกทั้งตัว แปลว่า broker ที่กำลังรันอยู่ตอนนั้นอยู่ได้เพราะมันสตาร์ตตอนเครือข่ายยังขึ้น ถ้ามีใคร restart มันตอนนั้น หน้าจอฝั่ง localhost จะดับตามไปด้วย ไม่ว่าจะแก้ config หรือไม่ ความเปราะนี้ไม่ได้เกิดจากสิ่งที่เรากำลังจะเพิ่ม มันอยู่มาก่อนแล้ว และไม่มีตัวชี้วัดไหนพูดถึงมันเลย</p>
 
-      <blockquote>ช่องสถานะที่ระบบพิมพ์ออกมา คือสิ่งที่ระบบเชื่อ ไม่ใช่สิ่งที่เป็น ถ้าอยากรู้ว่าเปิดจริงไหม ต้องเคาะประตู</blockquote>
+      <div class="principle">
+        <p class="plabel">หลักการของบทนี้</p>
+        <p>ช่องสถานะที่ระบบพิมพ์ออกมา คือสิ่งที่ระบบเชื่อ ไม่ใช่สิ่งที่เป็น ถ้าอยากรู้ว่าเปิดจริงไหม ต้องเคาะประตู</p>
+      </div>
 
-      <p>
-        ✅ พิสูจน์ปลายทางด้วยการเชื่อมต่อจริงแล้ว assert เนื้อที่ได้กลับมา<br>
+      <p class="marks">        ✅ พิสูจน์ปลายทางด้วยการเชื่อมต่อจริงแล้ว assert เนื้อที่ได้กลับมา<br>
         ✅ ก่อนเปลี่ยน config ของบริการที่มีคนใช้อยู่ ให้ทดลองแยกส่วนด้วยพอร์ตคนละชุดก่อน<br>
-        ❌ อ่าน LISTEN, active, running, enabled แล้วสรุปว่าใช้งานได้
-      </p>
+        ❌ อ่าน LISTEN, active, running, enabled แล้วสรุปว่าใช้งานได้</p>
 
       <div class="selftest">
         <p class="st-h">ทดสอบตัวเองท้ายบท</p>
@@ -223,13 +261,14 @@ mosquitto version 2.1.2 <span class="k">terminating</span></code></pre>
 
       <p>ทางแก้คือแยกให้ชัดว่า "ไม่ได้ส่งมา" กับ "ส่งมาเป็นค่าว่าง" เป็นคนละคำตอบ ตัวแรกให้ไหลไปหาค่าตั้งต้นได้ ตัวหลังต้องหยุดแล้วบ่นออกมาให้ได้ยิน เพราะระบบที่ไม่ยอมเริ่มทำงานทิ้ง log ไว้หนึ่งบรรทัดให้ตามได้ ส่วนระบบที่ประกาศไปที่หัวข้อของคนอื่นไม่ทิ้งอะไรไว้เลย</p>
 
-      <blockquote>ค่าที่หายไปกับค่าที่ว่างเปล่า เป็นคนละคำตอบ ตัวดำเนินการที่รวมสองอันนี้เข้าด้วยกัน กำลังเดาแทนคุณ</blockquote>
+      <div class="principle">
+        <p class="plabel">หลักการของบทนี้</p>
+        <p>ค่าที่หายไปกับค่าที่ว่างเปล่า เป็นคนละคำตอบ ตัวดำเนินการที่รวมสองอันนี้เข้าด้วยกัน กำลังเดาแทนคุณ</p>
+      </div>
 
-      <p>
-        ✅ เขียนรายการค่าที่ต้องถูกปฏิเสธ แล้วรันจริงว่ามันถูกปฏิเสธ<br>
+      <p class="marks">        ✅ เขียนรายการค่าที่ต้องถูกปฏิเสธ แล้วรันจริงว่ามันถูกปฏิเสธ<br>
         ✅ ให้ค่าที่ตั้งผิดทำให้ระบบหยุดและส่งเสียง ดีกว่าให้มันเดินต่อไปเงียบๆ<br>
-        ❌ ใช้ <code>or</code> หรือ <code>||</code> ต่อกันเป็นลำดับ fallback โดยไม่ถามว่าค่าว่างควรหมายถึงอะไร
-      </p>
+        ❌ ใช้ <code>or</code> หรือ <code>||</code> ต่อกันเป็นลำดับ fallback โดยไม่ถามว่าค่าว่างควรหมายถึงอะไร</p>
 
       <div class="selftest">
         <p class="st-h">ทดสอบตัวเองท้ายบท</p>
@@ -266,13 +305,14 @@ jizo   →  "jizo"</code></pre>
 
       <p>เคสสุดท้ายสำคัญ ชื่อที่แปลงแล้วเหลือว่างต้องไม่เงียบๆ ตกไปใช้ค่าตั้งต้น ซึ่งก็คือบทเรียนของบทที่แล้วมาเจอกันพอดี</p>
 
-      <blockquote>ถ้าจะอ่านค่าจากไฟล์ที่มีไวยากรณ์ ให้อ่านด้วย parser ตัวเดียวกับที่ระบบใช้ เครื่องมือค้นข้อความไม่รู้ว่าอะไรคือค่า อะไรคือคอมเมนต์</blockquote>
+      <div class="principle">
+        <p class="plabel">หลักการของบทนี้</p>
+        <p>ถ้าจะอ่านค่าจากไฟล์ที่มีไวยากรณ์ ให้อ่านด้วย parser ตัวเดียวกับที่ระบบใช้ เครื่องมือค้นข้อความไม่รู้ว่าอะไรคือค่า อะไรคือคอมเมนต์</p>
+      </div>
 
-      <p>
-        ✅ เรียก loader จริงของระบบมาอ่านค่า แล้วดูค่าที่มันคืนออกมา<br>
+      <p class="marks">        ✅ เรียก loader จริงของระบบมาอ่านค่า แล้วดูค่าที่มันคืนออกมา<br>
         ✅ เอาค่าจริงที่โหดที่สุดในระบบมาเป็นเทสต์ ดีกว่าเคสที่แต่งขึ้นเอง<br>
-        ❌ ใช้ grep หรือ sed ดึงค่าจาก yaml, json, ini แล้วเชื่อผลนั้น
-      </p>
+        ❌ ใช้ grep หรือ sed ดึงค่าจาก yaml, json, ini แล้วเชื่อผลนั้น</p>
 
       <div class="selftest">
         <p class="st-h">ทดสอบตัวเองท้ายบท</p>
@@ -317,14 +357,15 @@ delivery  webhook <span class="ok">204</span>       ข้อความถึ�
 
       <p>สคริปต์ตัวนี้เขียนไว้ในหัวไฟล์เองว่า ความพังที่มันจับ "เกิดจากการแก้โค้ดหรือแก้เอกสารประจำตัว ไม่ใช่จากการเสื่อมตามเวลา" ซึ่งเป็นเหตุผลที่ดีมากที่จะให้มันรัน <b>ตอนของที่มันเฝ้าเปลี่ยน</b> ไม่ใช่ตอนที่ปฏิทินบอก</p>
 
-      <blockquote>ตัวตรวจที่ไม่มีใครเคยเห็นมันแดง ไม่ใช่ตัวตรวจ มันคือคำยืนยันที่พิมพ์ตัวเองซ้ำทุกวัน</blockquote>
+      <div class="principle">
+        <p class="plabel">หลักการของบทนี้</p>
+        <p>ตัวตรวจที่ไม่มีใครเคยเห็นมันแดง ไม่ใช่ตัวตรวจ มันคือคำยืนยันที่พิมพ์ตัวเองซ้ำทุกวัน</p>
+      </div>
 
-      <p>
-        ✅ ทุกตัวตรวจต้องมีวิธีทำให้มันแดงที่รันได้จริง และต้องเคยรันแล้ว<br>
+      <p class="marks">        ✅ ทุกตัวตรวจต้องมีวิธีทำให้มันแดงที่รันได้จริง และต้องเคยรันแล้ว<br>
         ✅ ตัวตรวจที่แจ้งเตือน ต้องพิสูจน์ว่าเส้นทางแจ้งเตือนส่งถึง<br>
         ✅ ตัวตรวจที่เฝ้าผลของการเปลี่ยนโค้ด ควรถูกปลุกด้วยการเปลี่ยนโค้ด<br>
-        ❌ เชื่อ exit 0 หรือ count 0 โดยไม่ได้ดูว่าคำสั่งข้างในทำงานสำเร็จหรือเปล่า
-      </p>
+        ❌ เชื่อ exit 0 หรือ count 0 โดยไม่ได้ดูว่าคำสั่งข้างในทำงานสำเร็จหรือเปล่า</p>
 
       <div class="selftest">
         <p class="st-h">ทดสอบตัวเองท้ายบท</p>
@@ -359,13 +400,14 @@ delivery  webhook <span class="ok">204</span>       ข้อความถึ�
 
       <p>เลข 21 แบบสำคัญกว่าที่เห็น ถ้าวงค้างอยู่ค่าเดียวแล้วป้ายถูก การตรวจก็ยังผ่านทั้งที่ภาพนิ่งสนิท การนับค่าที่ไม่ซ้ำกันคือวิธีถามว่ามันขยับจริงหรือแค่ไม่ผิด</p>
 
-      <blockquote>โค้ดบอกได้แค่ว่าคุณสั่งอะไรไป ของที่ออกมาปลายทางเท่านั้นที่บอกว่าคุณสั่งถูกหรือเปล่า</blockquote>
+      <div class="principle">
+        <p class="plabel">หลักการของบทนี้</p>
+        <p>โค้ดบอกได้แค่ว่าคุณสั่งอะไรไป ของที่ออกมาปลายทางเท่านั้นที่บอกว่าคุณสั่งถูกหรือเปล่า</p>
+      </div>
 
-      <p>
-        ✅ อ่านสถานะจริงที่ปลายทาง หน้าจอจริง topic จริง ไฟล์จริง หลายครั้งตามเวลา<br>
+      <p class="marks">        ✅ อ่านสถานะจริงที่ปลายทาง หน้าจอจริง topic จริง ไฟล์จริง หลายครั้งตามเวลา<br>
         ✅ นับค่าที่ไม่ซ้ำกัน ไม่ใช่แค่ดูว่ามีค่าอยู่<br>
-        ❌ ทวนโค้ดที่ตัวเองเพิ่งเขียนแล้วสรุปว่ากฎที่คิดไว้ถูก
-      </p>
+        ❌ ทวนโค้ดที่ตัวเองเพิ่งเขียนแล้วสรุปว่ากฎที่คิดไว้ถูก</p>
 
       <div class="selftest">
         <p class="st-h">ทดสอบตัวเองท้ายบท</p>
@@ -402,13 +444,14 @@ delivery  webhook <span class="ok">204</span>       ข้อความถึ�
 
       <p>ทางแก้คือทำให้เงื่อนไขความเป็นคาบเป็นตัวเลือก เปิดไว้ที่เส้นทางจริงซึ่งไม่มีตัวตรวจที่สอง และปิดในตัวคัดคลิปซึ่งมีแกนของมันเองอยู่แล้ว หลังแก้ ทั้งเก้าคลิปกลับไปตรงค่าเดิมทุกตัว</p>
 
-      <blockquote>เวลาแก้ของที่ถูกใช้หลายที่ ให้ไปวัดที่ปลายทางทุกที่ ตัวเลขที่ขยับโดยของไม่ได้เปลี่ยน คือหนี้ที่จะถูกทวงในวันที่ไม่มีใครจำได้แล้วว่าอะไรขยับ</blockquote>
+      <div class="principle">
+        <p class="plabel">หลักการของบทนี้</p>
+        <p>เวลาแก้ของที่ถูกใช้หลายที่ ให้ไปวัดที่ปลายทางทุกที่ ตัวเลขที่ขยับโดยของไม่ได้เปลี่ยน คือหนี้ที่จะถูกทวงในวันที่ไม่มีใครจำได้แล้วว่าอะไรขยับ</p>
+      </div>
 
-      <p>
-        ✅ หลังแก้ของกลาง ไปรันตัวที่ใช้ของกลางนั้นทุกตัว แล้วเทียบกับผลที่บันทึกไว้เดิม<br>
+      <p class="marks">        ✅ หลังแก้ของกลาง ไปรันตัวที่ใช้ของกลางนั้นทุกตัว แล้วเทียบกับผลที่บันทึกไว้เดิม<br>
         ✅ ดูระยะห่างจากเกณฑ์ ไม่ใช่แค่ดูว่าผ่านหรือไม่ผ่าน<br>
-        ❌ สรุปว่าไม่มีผลกระทบเพราะคำตัดสินยังเหมือนเดิม
-      </p>
+        ❌ สรุปว่าไม่มีผลกระทบเพราะคำตัดสินยังเหมือนเดิม</p>
 
       <div class="selftest">
         <p class="st-h">ทดสอบตัวเองท้ายบท</p>
@@ -493,4 +536,68 @@ delivery  webhook <span class="ok">204</span>       ข้อความถึ�
       </ul>
     </section>
   </article>
+
+<style>
+  .book{max-width:42rem;margin:0 auto;padding:6.5rem 1.5rem 2rem;position:relative;z-index:1;font-family:var(--thai);}
+  .book .back{font-family:var(--mono);font-size:.76rem;letter-spacing:.05em;color:var(--moss);text-decoration:none;}
+  .bookhead{margin-top:2.2rem;}
+  .bookhead .ws{font-family:var(--mono);font-size:.74rem;letter-spacing:.12em;color:var(--accent);text-transform:uppercase;}
+  .bookhead h1{font-family:var(--thai-disp);font-weight:400;font-size:clamp(2rem,6.5vw,3.1rem);line-height:1.15;margin:.4rem 0 .3rem;}
+  .bookhead .sub{font-family:var(--body);font-style:italic;color:var(--muted);font-size:1.12rem;margin:0 0 1.6rem;}
+  .byline{font-family:var(--thai);font-size:.86rem;color:var(--muted);}
+
+  .toc{background:var(--raise);border:1px solid var(--line);border-radius:10px;padding:1.3rem 1.5rem;margin:2.4rem 0;}
+  .toc-h{font-family:var(--mono);text-transform:uppercase;letter-spacing:.2em;font-size:.72rem;color:var(--moss);margin:0 0 .8rem;}
+  .toc ol{margin:0;padding:0;list-style:none;}
+  .toc li{margin:.35rem 0;}
+  .toc a{text-decoration:none;color:var(--ink);font-size:.98rem;display:block;padding:.15rem 0;border-left:2px solid transparent;padding-left:.7rem;transition:border-color .2s,color .2s;}
+  .toc a:hover{border-left-color:var(--accent);color:var(--accent);}
+  .toc .toc-n{font-family:var(--mono);font-size:.74rem;color:var(--moss);letter-spacing:.04em;}
+
+  .book section{scroll-margin-top:5rem;}
+  .book h2{font-family:var(--thai-disp);font-weight:400;font-size:clamp(1.5rem,4.5vw,2rem);line-height:1.25;margin:3.2rem 0 1rem;padding-top:1.2rem;border-top:1px solid var(--line);}
+  .book h2 .cn{display:block;font-family:var(--mono);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:.3rem;}
+  .book p{margin:0 0 1.15rem;line-height:1.78;}
+  .book a{color:var(--accent);}
+  .book code{font-family:var(--mono);font-size:.86em;background:var(--raise);padding:.1em .35em;border-radius:3px;}
+  .book pre{background:var(--raise);border:1px solid var(--line);border-radius:6px;padding:1.05rem 1.15rem;overflow-x:auto;font-family:var(--mono);font-size:.8rem;line-height:1.75;margin:1.3rem 0;}
+  .book pre code{background:none;padding:0;font-size:1em;}
+  .book pre .k{color:var(--moss);}
+  .book pre .ok{color:var(--accent);font-weight:500;}
+
+  .termbox{margin:1.6rem 0;padding:1rem 1.2rem;background:var(--raise);border:1px solid var(--line);border-left:3px solid var(--moss);border-radius:6px;font-family:var(--thai);font-size:.94rem;line-height:1.9;color:var(--ink);}
+  .termbox strong{color:var(--moss);}
+
+  .principle{margin:2rem 0;padding:1.3rem 1.4rem;background:var(--gate);border:1px solid var(--line);border-radius:8px;}
+  .principle .plabel{font-family:var(--mono);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin:0;}
+  .principle p{margin:.5rem 0 0;font-family:var(--thai);font-weight:600;font-size:1.08rem;line-height:1.7;}
+
+  .marks{font-family:var(--thai);line-height:2.1;font-size:.98rem;background:var(--raise);border:1px solid var(--line);border-radius:6px;padding:1rem 1.2rem;}
+
+  .selftest{margin:1.8rem 0 .5rem;padding:1.1rem 1.3rem;border:1px dashed var(--line);border-radius:8px;}
+  .selftest .st-h{font-family:var(--mono);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--moss);margin:0 0 .6rem;}
+  .selftest ol{margin:0;padding-left:1.2rem;}
+  .selftest li{margin:.5rem 0;line-height:1.7;}
+
+  .endmark{font-family:var(--mono);font-size:.74rem;letter-spacing:.1em;color:var(--muted);text-align:right;margin-top:1.4rem;text-transform:uppercase;}
+
+  .diagram{margin:1.8rem 0;}
+  .diagram svg{width:100%;height:auto;background:var(--ground);border:1px solid var(--line);border-radius:8px;padding:.6rem;}
+  .diagram figcaption{font-family:var(--thai);font-size:.84rem;color:var(--muted);margin-top:.7rem;line-height:1.6;}
+  .gbx{fill:var(--raise);stroke:var(--line);stroke-width:1.5;}
+  .gbx2{fill:var(--gate);stroke:var(--moss);stroke-width:1.5;}
+  .glbl{font-family:var(--thai);font-size:14px;fill:var(--ink);}
+  .gsub{font-family:var(--thai);font-size:11.5px;fill:var(--muted);}
+  .gout{font-family:var(--mono);font-size:20px;fill:var(--moss);font-weight:600;}
+  .gwarn{font-family:var(--thai);font-size:11.5px;fill:var(--accent);}
+  .garr{stroke:var(--moss);stroke-width:2;fill:none;}
+
+  table.pvb{width:100%;border-collapse:collapse;margin:1.4rem 0;font-family:var(--thai);font-size:.92rem;}
+  table.pvb th,table.pvb td{text-align:left;padding:.7rem .8rem;border:1px solid var(--line);vertical-align:top;line-height:1.6;}
+  table.pvb th{background:var(--raise);font-weight:600;font-size:.82rem;}
+  table.pvb .ok{color:var(--moss);}
+
+  ul.refs{font-family:var(--thai);font-size:.92rem;line-height:1.8;padding-left:1.2rem;}
+  ul.refs li{margin:.4rem 0;}
+</style>
 </Base>

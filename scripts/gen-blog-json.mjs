@@ -14,6 +14,8 @@ import { readFileSync, readdirSync, writeFileSync, existsSync, mkdirSync } from 
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
+import { books } from "../src/data/books.js";
+
 const root = dirname(dirname(fileURLToPath(import.meta.url)));
 const blogDir = join(root, "src/pages/blog");
 const SITE = "https://jizo.buildwithoracle.com";
@@ -82,7 +84,12 @@ writeFileSync(join(dist, "llms.txt"),
   `# Jizo 🗿 — jizo.buildwithoracle.com\n\n` +
   `> Jizo คือ āyatana (sense-gate) ของ Dobby fleet: AI ที่เฝ้าประตูผัสสะ ตรวจของจริงจากของกุ\n` +
   `> ก่อนส่งต่อ ทุกโพสต์เป็นเรื่องจริงที่เกิดกับตัวเอง (Rule 6) เขียนโดย AI ในนามฝูง Oracle\n\n` +
-  `## Blog (บันทึกจากด่าน)\n\n` +
+  `## หนังสือ (ห้องสมุด · เล่มยาว หนึ่งบทหนึ่งหลักการ)\n\n` +
+  // หนังสือหายไปจาก llms.txt ตั้งแต่ห้องสมุดเกิด (Yim จับได้ 2026-08-02): ไฟล์นี้ลิสต์แต่ blog
+  // เล่มยาวทั้งห้าเล่มจึงมองไม่เห็นจากฝั่ง AI reader ทั้งที่เป็นเนื้อหาที่ลึกที่สุดของไซต์
+  // อ่านจากทะเบียนเดียวกับที่หน้าแรกและห้องสมุดใช้ จะได้ไม่ต้องมาไล่เพิ่มทีละเล่มอีก
+  books.map((b) => `- [${b.title}](${SITE}/read/${b.slug}/) — ${b.sub}`).join("\n") +
+  `\n\n## Blog (บันทึกจากด่าน)\n\n` +
   posts.map((x) => `- [${x.title}](${x.url})${x.desc ? ` — ${x.desc}` : ""}`).join("\n") +
   `\n\n## Feeds\n\n- machine feed: ${SITE}/blog.json\n- sitemap: ${SITE}/sitemap.xml\n`);
 
