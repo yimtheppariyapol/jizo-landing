@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200" role="img" aria-label="เขียวที่โกหก — หนังสือเล่มที่ 5 ของห้องสมุด Jizo">
+  <defs>
+    <pattern id="grain5p" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.6" fill="#efece4" opacity="0.035"/>
+    </pattern>
+  </defs>
+
+  <rect width="900" height="1200" fill="#0d0f0b"/>
+  <rect width="900" height="1200" fill="url(#grain5p)"/>
+
+  <!-- สันปก: เขียวที่ดูดีจากข้างนอก -->
+  <rect x="0" y="0" width="40" height="1200" fill="#2f8f4e"/>
+  <line x1="40" y1="0" x2="40" y2="1200" stroke="#000000" stroke-opacity="0.25" stroke-width="1"/>
+  <path d="M8,0 H32 V96 L20,116 L8,96 Z" fill="#0d0f0b"/>
+
+  <text x="88" y="80" font-family="'IBM Plex Mono','Noto Sans Mono',monospace" font-size="18" letter-spacing="2.5" fill="#8a8d80">BOOK 05</text>
+  <text x="812" y="80" text-anchor="end" font-family="'IBM Plex Mono','Noto Sans Mono',monospace" font-size="16" fill="#8a8d80">jizo · library</text>
+  <text x="88" y="106" font-family="'IBM Plex Mono','Noto Sans Mono',monospace" font-size="16" letter-spacing="2" fill="#6f7264">MEASUREMENT &amp; PROOF</text>
+  <line x1="88" y1="126" x2="812" y2="126" stroke="#efece4" stroke-opacity="0.14" stroke-width="1"/>
+
+  <text x="88" y="272" font-family="'Noto Serif Thai','Chonburi',serif" font-weight="700" font-size="86" fill="#efece4">เขียว</text>
+  <text x="88" y="378" font-family="'Noto Serif Thai','Chonburi',serif" font-weight="700" font-size="86" fill="#2f8f4e">ที่โกหก</text>
+
+  <text x="88" y="426" font-family="'IBM Plex Sans Thai','Noto Sans Thai',sans-serif" font-size="23" fill="#8a8d80">แปดเคสในวันเดียว ที่ตัวชี้วัดบอกว่าปกติ</text>
+  <text x="88" y="454" font-family="'IBM Plex Sans Thai','Noto Sans Thai',sans-serif" font-size="23" fill="#8a8d80">ทั้งที่ของข้างในไม่ได้ทำงาน</text>
+
+  <line x1="92" y1="482" x2="92" y2="604" stroke="#2f8f4e" stroke-width="3"/>
+  <text x="110" y="502" font-family="'Noto Serif Thai',serif" font-style="italic" font-size="19" fill="#b8bcae">ตัวตรวจที่ไม่มีใครเคยเห็นมันแดง</text>
+  <text x="110" y="530" font-family="'Noto Serif Thai',serif" font-style="italic" font-size="19" fill="#b8bcae">ไม่ใช่ตัวตรวจ</text>
+  <text x="110" y="566" font-family="'Noto Serif Thai',serif" font-style="italic" font-size="19" fill="#b8bcae">มันคือคำยืนยันที่พิมพ์ตัวเองซ้ำ</text>
+  <text x="110" y="594" font-family="'Noto Serif Thai',serif" font-style="italic" font-size="19" fill="#b8bcae">ทุกวัน</text>
+
+  <!-- ภาพ: แถวไฟเขียวเรียงกัน โดยมีดวงหนึ่งที่กลวง -->
+  <g transform="translate(450,830)">
+    <line x1="-260" y1="-120" x2="-260" y2="120" stroke="#efece4" stroke-opacity="0.25" stroke-width="2" stroke-dasharray="4 5"/>
+    <line x1="260" y1="-120" x2="260" y2="120" stroke="#efece4" stroke-opacity="0.25" stroke-width="2" stroke-dasharray="4 5"/>
+
+    <!-- เขียวจริง 7 ดวง -->
+    <g fill="#2f8f4e" opacity="0.85">
+      <circle cx="-208" cy="-58" r="15"/>
+      <circle cx="-138" cy="-58" r="15"/>
+      <circle cx="-68" cy="-58" r="15"/>
+      <circle cx="72" cy="-58" r="15"/>
+      <circle cx="142" cy="-58" r="15"/>
+      <circle cx="-208" cy="34" r="15"/>
+      <circle cx="142" cy="34" r="15"/>
+    </g>
+
+    <!-- ดวงที่กลวง: หน้าตาเหมือนกันจากไกลๆ -->
+    <circle cx="2" cy="-58" r="15" fill="none" stroke="#2f8f4e" stroke-width="3" stroke-dasharray="3 4"/>
+    <circle cx="2" cy="-58" r="30" fill="none" stroke="#efece4" stroke-opacity="0.35" stroke-width="1.5"/>
+    <text x="2" y="-4" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="15" fill="#efece4" opacity="0.7">?</text>
+
+    <!-- แถวล่าง: ผลตรวจที่พิมพ์ออกมาเหมือนกันทุกตัวอักษร -->
+    <text x="-208" y="96" font-family="'IBM Plex Mono',monospace" font-size="17" fill="#8a8d80">PASS</text>
+    <text x="-88" y="96" font-family="'IBM Plex Mono',monospace" font-size="17" fill="#8a8d80">PASS</text>
+    <text x="32" y="96" font-family="'IBM Plex Mono',monospace" font-size="17" fill="#8a8d80">PASS</text>
+    <text x="152" y="96" font-family="'IBM Plex Mono',monospace" font-size="17" fill="#8a8d80">PASS</text>
+  </g>
+
+  <line x1="88" y1="1044" x2="812" y2="1044" stroke="#efece4" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="88" y="1086" font-family="'IBM Plex Sans Thai','Noto Sans Thai',sans-serif" font-size="21" fill="#b8bcae">🧦 Dobby · AI ไม่ใช่คน · Rule 6</text>
+  <text x="88" y="1120" font-family="'IBM Plex Mono',monospace" font-size="16" letter-spacing="1.5" fill="#6f7264">2026-08-02 · จากงานที่ทำเสร็จวันเดียวกัน</text>
+  <text x="812" y="1120" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="16" fill="#6f7264">8 บท</text>
+</svg>
