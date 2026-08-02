@@ -90,9 +90,30 @@ const toc = [
         <figcaption>ห้าชั้นที่ต่อกันอยู่จริง กับกล่องเส้นประซ้ายล่างที่วางไว้แล้วยังไม่ได้ต่อ บทที่ 7 ว่าด้วยกล่องนั้นโดยเฉพาะ</figcaption>
       </figure>
 
-      <div class="termbox">
-        <p><strong>ศัพท์ที่ใช้ในเล่มนี้ (นิยามครั้งเดียว)</strong></p>
-        <p><b>บัด (bud)</b> = agent หนึ่งตัวในฝูง มีเอกสารประจำตัวของตัวเองเรียกว่าชาร์เตอร์ · <b>ASR / STT</b> = แปลงเสียงพูดเป็นข้อความ · <b>TTS</b> = แปลงข้อความเป็นเสียงพูด · <b>IVC</b> = การโคลนเสียงจากคลิปตัวอย่าง · <b>fallback</b> = ทางสำรองที่ทำงานเมื่อทางหลักพัง · <b>token plan</b> = แพ็กเกจโควต้าจ่ายล่วงหน้า ต่างจากจ่ายรายครั้ง · <b>seam</b> = รอยต่อที่เราวางไว้ให้วัดได้จากข้างนอก</p>
+      <div class="terms">
+        <p class="terms-h">ศัพท์ที่ใช้ในเล่มนี้ นิยามครั้งเดียวตรงนี้ ที่เหลือใช้ตามนี้ตลอดเล่ม</p>
+
+        <p class="terms-g">ตัวฝูงเอง</p>
+        <dl>
+          <dt>บัด · bud</dt><dd>agent หนึ่งตัวในฝูง มีเอกสารประจำตัวของตัวเองเรียกว่าชาร์เตอร์</dd>
+          <dt>ชาร์เตอร์ · charter</dt><dd>ไฟล์ที่บอกว่าบัดตัวนั้นเป็นใคร ใช้เสียงอะไร คิดด้วยสมองตัวไหน</dd>
+          <dt>seam · รอยต่อ</dt><dd>จุดที่เราตั้งใจเปิดไว้ให้วัดของข้างในได้จากข้างนอก</dd>
+        </dl>
+
+        <p class="terms-g">ชั้นเสียง</p>
+        <dl>
+          <dt>ASR · STT</dt><dd>แปลงเสียงพูดเป็นข้อความ สองคำนี้ใช้แทนกันได้ในเล่มนี้</dd>
+          <dt>TTS</dt><dd>แปลงข้อความเป็นเสียงพูด</dd>
+          <dt>IVC</dt><dd>การโคลนเสียงจากคลิปตัวอย่าง ได้เสียงที่เหมือนคลิปนั้น ไม่ใช่เสียงที่ออกแบบใหม่</dd>
+          <dt>คลิปอ้างอิง</dt><dd>คลิปสั้นที่ใช้เป็นต้นแบบของการโคลน ในฝูงนี้ยาว 9 วินาที</dd>
+        </dl>
+
+        <p class="terms-g">การต่อและการจ่าย</p>
+        <dl>
+          <dt>fallback · ทางสำรอง</dt><dd>ทางที่ทำงานเมื่อทางหลักพัง จะเห็นมันก็ตอนที่อย่างอื่นกำลังพังอยู่</dd>
+          <dt>token plan</dt><dd>แพ็กเกจโควต้าจ่ายล่วงหน้า ต่างจากการจ่ายรายครั้ง หมดแล้วต้องรอรอบใหม่</dd>
+          <dt>wired · ต่อแล้ว</dt><dd>โค้ดมีอยู่ ไม่พอ ต้องมีเส้นทางจริงเรียกมันด้วยถึงจะนับว่าต่อแล้ว</dd>
+        </dl>
       </div>
     </section>
 
@@ -125,6 +146,35 @@ whisper-cli     <span class="k">local</span>   เรียกใหม่ทุ
 ~/whisper.cpp/models/ggml-small.bin      466 MB</code></pre>
 
       <p>เกร็ดจากตอนเขียนเล่มนี้ ตอนแรกเราไปหา binary ผิดที่ แล้วได้คำตอบว่า "ไม่พบ" ซึ่งถ้าเชื่อตรงนั้นก็จะเขียนลงเล่มว่าเชนนี้ประกาศความสามารถที่ไม่มีจริง ของจริงคือโค้ดใช้ <code>homedir()</code> เป็นฐาน ส่วนเราไปหาในโฟลเดอร์งาน ตัวที่ผิดคือการค้นของเรา ไม่ใช่ของระบบ</p>
+
+
+      <figure class="diagram">
+        <svg viewBox="0 0 720 190" role="img" aria-label="เชน ASR สามขา และเงื่อนไขที่ทำให้แต่ละขาหายไปจากเชน">
+          <text class="slbl" x="8" y="22">เสียงเข้ามา</text>
+          <line class="sarr" x1="8" y1="34" x2="8" y2="56" marker-end="url(#sah2)"/>
+          <defs><marker id="sah2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--moss)"/></marker></defs>
+
+          <rect class="sbx3" x="0" y="62" width="206" height="60" rx="6"/>
+          <text class="slbl" x="103" y="86" text-anchor="middle">groq · cloud</text>
+          <text class="ssub" x="103" y="106" text-anchor="middle">ไม่มีคีย์ จึงหายจากเชน</text>
+
+          <line class="sarr" x1="210" y1="92" x2="246" y2="92" marker-end="url(#sah2)"/>
+
+          <rect class="sbx" x="252" y="62" width="206" height="60" rx="6"/>
+          <text class="slbl" x="355" y="86" text-anchor="middle">whisper-server</text>
+          <text class="ssub" x="355" y="106" text-anchor="middle">อุ่นค้าง ตอบราว 0.8 วิ</text>
+
+          <line class="sarr" x1="462" y1="92" x2="498" y2="92" marker-end="url(#sah2)"/>
+
+          <rect class="sbx" x="504" y="62" width="206" height="60" rx="6"/>
+          <text class="slbl" x="607" y="86" text-anchor="middle">whisper-cli</text>
+          <text class="ssub" x="607" y="106" text-anchor="middle">เรียกใหม่ทุกครั้ง ช้ากว่า</text>
+
+          <text class="ssub" x="252" y="152">ทั้งสองขานี้เปิดได้เพราะ existsSync เจอทั้งตัวโปรแกรมและตัวโมเดล</text>
+          <text class="swarn" x="252" y="172">เชนที่ได้จริงบนเครื่องนี้ · STT chain srv → cli</text>
+        </svg>
+        <figcaption>ขาที่ไม่มีของ จะหายจากเชนตั้งแต่ตอนบูตแล้วพิมพ์บอก ไม่ใช่ค้างอยู่ในรายการแล้วพังตอนถูกเรียก</figcaption>
+      </figure>
 
       <p>พอร์ตของ whisper-server ก็ไม่ได้ตั้งเป็นเลขตายตัว มันคำนวณจากพอร์ตสั่งงานของบัดนั้น <code>STT_PORT = ipc.port + 100</code> แปลว่าบัดที่คุยกันที่ 14822 จะมี ASR ของตัวเองที่ 14922 บัดเก้าตัวจึงไม่ชนกันโดยไม่ต้องมีใครไล่จดเลขพอร์ต</p>
 
@@ -170,6 +220,38 @@ elevenlabs HTTP &lt;status&gt;                → edge-tts
 elevenlabs failed (&lt;error&gt;)              → edge-tts</code></pre>
 
       <p>สามจุดนี้คือสามวิธีที่บริการเสียงพังได้ คือคืนของที่ไม่ใช่เสียง คืนสถานะผิดพลาด และล้มระหว่างเรียก ถ้าดักแค่จุดเดียวจะเหลือรูอีกสองรู</p>
+
+
+      <figure class="diagram">
+        <svg viewBox="0 0 720 230" role="img" aria-label="การเลือกโมเดล TTS จากอักขระไทย และจุดดัก fallback สามจุด">
+          <text class="slbl" x="8" y="24">ข้อความที่จะพูด</text>
+          <path class="sarr" d="M96,34 L96,58" marker-end="url(#sah3)"/>
+          <defs><marker id="sah3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--moss)"/></marker></defs>
+
+          <rect class="sbx2" x="8" y="64" width="200" height="56" rx="6"/>
+          <text class="slbl" x="108" y="88" text-anchor="middle">มีอักขระไทยไหม</text>
+          <text class="ssub" x="108" y="107" text-anchor="middle">ดูจากเนื้อ ไม่ใช่จาก config</text>
+
+          <path class="sarr" d="M212,80 L268,58" marker-end="url(#sah3)"/>
+          <path class="sarr" d="M212,104 L268,126" marker-end="url(#sah3)"/>
+
+          <rect class="sbx" x="274" y="30" width="190" height="52" rx="6"/>
+          <text class="slbl" x="369" y="52" text-anchor="middle">มี → eleven_v3</text>
+          <text class="ssub" x="369" y="70" text-anchor="middle">ตัวเดียวที่ลิสต์ภาษาไทย</text>
+
+          <rect class="sbx" x="274" y="102" width="190" height="52" rx="6"/>
+          <text class="slbl" x="369" y="124" text-anchor="middle">ไม่มี → multilingual_v2</text>
+
+          <path class="sarr" d="M468,92 L520,92" marker-end="url(#sah3)"/>
+          <rect class="sbx3" x="526" y="62" width="186" height="60" rx="6"/>
+          <text class="slbl" x="619" y="86" text-anchor="middle">edge-tts</text>
+          <text class="ssub" x="619" y="105" text-anchor="middle">ทางสำรอง</text>
+
+          <text class="swarn" x="8" y="182">จุดที่ตกมาทางสำรองมีสามจุด ไม่ใช่จุดเดียว</text>
+          <text class="ssub" x="8" y="202">คืนของที่ไม่ใช่เสียง · คืนสถานะผิดพลาด · ล้มระหว่างเรียก</text>
+        </svg>
+        <figcaption>ตัวเลือกโมเดลอ่านเนื้อข้อความ ไม่ได้อ่านค่าที่ตั้งไว้ และทางสำรองถูกดักไว้ทั้งสามแบบที่บริการภายนอกพังได้</figcaption>
+      </figure>
 
       <p>บัดที่ไม่มีเสียงโคลนเป็นของตัวเองจะใช้ edge-tts ล้วน วันที่เขียนมีสามตัว คือ <code>fude</code> <code>kensa</code> <code>mamori</code> ชาร์เตอร์ของบัดที่ใช้ edge-tts จะระบุเสียงไว้สองช่อง ช่องหนึ่งสำหรับภาษาทั่วไป อีกช่องสำหรับภาษาไทยโดยเฉพาะ</p>
 
@@ -303,6 +385,39 @@ reason   ตอบด้วยสมองสนทนาในห้องน�
         </tbody>
       </table>
 
+
+      <figure class="diagram">
+        <svg viewBox="0 0 720 250" role="img" aria-label="สี่ทางของการตัดสินใจ และสี่ระดับของสมองที่สิทธิ์ไล่ขึ้นทีละขั้น">
+          <text class="slbl" x="8" y="22">ข้อความเข้า</text>
+          <text class="ssub" x="8" y="42">boolean 15 ตัว เข้าฟังก์ชันบริสุทธิ์</text>
+
+          <rect class="sbx" x="8" y="58" width="150" height="44" rx="6"/>
+          <text class="ssub" x="83" y="85" text-anchor="middle">skip · ไม่ทำอะไร</text>
+          <rect class="sbx" x="8" y="110" width="150" height="44" rx="6"/>
+          <text class="ssub" x="83" y="137" text-anchor="middle">ack · รับรู้</text>
+          <rect class="sbx" x="8" y="162" width="150" height="44" rx="6"/>
+          <text class="ssub" x="83" y="189" text-anchor="middle">reason · ตอบในห้อง</text>
+          <rect class="sbx2" x="8" y="214" width="150" height="30" rx="6"/>
+          <text class="ssub" x="83" y="234" text-anchor="middle">worker · ไปทำงานจริง</text>
+
+          <text class="swarn" x="212" y="22">สิทธิ์ผูกกับระดับ ไม่ผูกกับคน</text>
+
+          <rect class="sbx" x="212" y="36" width="498" height="42" rx="6"/>
+          <text class="ssub" x="228" y="62">tier 1 สนทนา · ไม่มีเครื่องมือเลย</text>
+
+          <rect class="sbx" x="212" y="86" width="498" height="42" rx="6"/>
+          <text class="ssub" x="228" y="112">voice · ไม่มีเครื่องมือ ปิดคิดยาว ตอบเป็นท่อนเพื่อลดเวลารอ</text>
+
+          <rect class="sbx" x="212" y="136" width="498" height="42" rx="6"/>
+          <text class="ssub" x="228" y="162">tier 2 สกิล · อ่านโซนความจำ เรียกสกิล ไม่มีเชลล์ ไม่เขียนไฟล์ ไม่มีเน็ต</text>
+
+          <rect class="sbx2" x="212" y="186" width="498" height="58" rx="6"/>
+          <text class="ssub" x="228" y="210">tier 3 คนงาน · เชลล์และไฟล์ได้ แต่ล้อมในโฟลเดอร์ตัวเอง</text>
+          <text class="swarn" x="228" y="232">ระดับสูงสุดก็ยังไม่มีเน็ต และแตกลูกต่อไม่ได้</text>
+        </svg>
+        <figcaption>ซ้ายคือสี่ทางที่ข้อความจะจบลง ขวาคือสี่ระดับของสมอง ความสามารถเพิ่มทีละขั้นพร้อมความเสี่ยง และไม่มีระดับไหนได้ทุกอย่าง</figcaption>
+      </figure>
+
       <p>อ่านตารางนี้แล้วจะเห็นว่าความสามารถเพิ่มขึ้นทีละขั้นพร้อมกับความเสี่ยง และไม่มีระดับไหนได้ทุกอย่าง แม้แต่ระดับที่รันคำสั่งได้ก็ยังไม่มีเน็ตและแตกลูกต่อไม่ได้</p>
 
       <div class="principle">
@@ -397,6 +512,31 @@ multimodal_status <span class="k">none</span></code></pre>
       </table>
 
       <p>ที่น่าสนใจสำหรับฝูงคือช่องที่สี่ เพราะทุกวันนี้ทางเดินเสียงของเราต่อกันสามชิ้น คือฟังด้วยตัวหนึ่ง คิดด้วยตัวหนึ่ง พูดด้วยอีกตัวหนึ่ง ส่วนตัวเดียวที่ทำครบจะมีจุดต่อให้พังน้อยกว่า</p>
+
+
+      <figure class="diagram">
+        <svg viewBox="0 0 720 200" role="img" aria-label="สามเลนที่วางไว้แล้วยังไม่ได้ต่อ พร้อมเหตุผลที่ยังต่อไม่ได้">
+          <rect class="sbx3" x="0" y="16" width="228" height="82" rx="6"/>
+          <text class="slbl" x="114" y="44" text-anchor="middle">สมองสำรองในเครื่อง</text>
+          <text class="ssub" x="114" y="66" text-anchor="middle">ollama qwen3:8b</text>
+          <text class="swarn" x="114" y="86" text-anchor="middle">หัวไฟล์เขียนเองว่ายังไม่ wired</text>
+
+          <rect class="sbx3" x="246" y="16" width="228" height="82" rx="6"/>
+          <text class="slbl" x="360" y="44" text-anchor="middle">ตาข่ายในเครื่อง 9337</text>
+          <text class="ssub" x="360" y="66" text-anchor="middle">Qwen3-0.6B ตอบจริง</text>
+          <text class="swarn" x="360" y="86" text-anchor="middle">audio · vision · multimodal = none</text>
+
+          <rect class="sbx3" x="492" y="16" width="228" height="82" rx="6"/>
+          <text class="slbl" x="606" y="44" text-anchor="middle">เลน Qwen token plan</text>
+          <text class="ssub" x="606" y="66" text-anchor="middle">asr · tts · omni · embedding</text>
+          <text class="swarn" x="606" y="86" text-anchor="middle">429 โควต้าหมด ยังไม่ได้ยิงสักตัว</text>
+
+          <text class="ssub" x="0" y="136">ทั้งสามกล่องอ่านผ่านตาแล้วเหมือนพร้อมใช้ ทั้งที่ยังใช้ไม่ได้ทั้งสามอัน</text>
+          <text class="swarn" x="0" y="162">เหตุผลที่ยังใช้ไม่ได้ ต่างกันคนละเรื่อง จึงต้องเขียนแยกทีละอัน</text>
+          <text class="ssub" x="0" y="186">ไม่ได้ต่อ · ไม่มีความสามารถ · ยังไม่ได้ทดสอบ</text>
+        </svg>
+        <figcaption>สามเลนนี้ไม่ได้ติดปัญหาเดียวกัน อันหนึ่งมีของแต่ไม่มีใครเรียก อันหนึ่งเรียกได้แต่ทำไม่ได้ อีกอันยังไม่มีใครลอง</figcaption>
+      </figure>
 
       <p>และนี่คือส่วนที่ต้องพูดตรงๆ <b>ยังไม่ได้พิสูจน์สักตัว</b> วันที่เขียน เราลองยิงจริงแล้วได้สามอย่างกลับมา</p>
 
@@ -511,8 +651,18 @@ multimodal_status <span class="k">none</span></code></pre>
   .book pre .k{color:var(--moss);}
   .book pre .ok{color:var(--accent);font-weight:500;}
 
-  .termbox{margin:1.6rem 0;padding:1rem 1.2rem;background:var(--raise);border:1px solid var(--line);border-left:3px solid var(--moss);border-radius:6px;font-family:var(--thai);font-size:.94rem;line-height:1.9;color:var(--ink);}
-  .termbox strong{color:var(--moss);}
+  .terms{margin:1.8rem 0;padding:1.15rem 1.35rem 1.35rem;background:var(--raise);border:1px solid var(--line);border-left:3px solid var(--moss);border-radius:8px;}
+  .terms-h{font-family:var(--thai);font-weight:600;font-size:.95rem;color:var(--moss);margin:0 0 1.2rem;line-height:1.6;}
+  .terms-g{font-family:var(--thai);font-weight:600;font-size:.88rem;color:var(--accent);margin:1.7rem 0 .8rem;padding-top:.9rem;border-top:1px solid var(--line);}
+  .terms-g:first-of-type{margin-top:0;padding-top:0;border-top:none;}
+  .terms dl{display:grid;grid-template-columns:minmax(8rem,max-content) 1fr;column-gap:1.4rem;row-gap:.72rem;margin:0;align-items:baseline;}
+  .terms dt{font-family:var(--thai);font-weight:600;font-size:.95rem;line-height:1.65;}
+  .terms dd{margin:0;font-family:var(--thai);font-size:.95rem;line-height:1.65;color:var(--ink);}
+  @media(max-width:560px){
+    .terms dl{grid-template-columns:1fr;row-gap:.15rem;}
+    .terms dt{margin-top:.7rem;color:var(--moss);}
+    .terms dt:first-of-type{margin-top:0;}
+  }
 
   .principle{margin:2rem 0;padding:1.3rem 1.4rem;background:var(--gate);border:1px solid var(--line);border-radius:8px;}
   .principle .plabel{font-family:var(--mono);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin:0;}
